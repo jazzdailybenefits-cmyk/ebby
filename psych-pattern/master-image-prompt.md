@@ -1,11 +1,13 @@
+> This prompt follows the LOCKED Psych Pattern Visual Style Bible (`visual-style-bible.md`). Only fill in HEADLINE, SCENE, LAYOUT, CAMERA and MOOD. Do not change any other line. Use the fixed cast colors and attach the saved character reference sheet when your tool allows it.
+
 Hand-drawn 2D cartoon explainer illustration in the "Psych Pattern Parchment Sketch" style, 16:9 horizontal frame.
 
 HEADLINE: At the top center, a bold ALL-CAPS hand-lettered black marker headline (1–3 words) that reads "[HEADLINE]", thick slightly uneven strokes, like a teacher writing on paper.
 
 SCENE: [WHO is in the scene + WHAT they are doing + KEY PROP or SYMBOL]. One clear idea only.
 
-CHARACTERS: Minimalist bobblehead stick figures — oversized perfectly round white head, thick near-black ink outline, soft grey shading crescent on one side of the head, two dot eyes, expressive eyebrows, small curved mouth, thin single-line arms and legs, simple solid-color tunic body. Emotion shown through eyebrows, mouth shape, sweat drops, motion ticks and squiggles. Background people are faceless flat olive or ochre silhouettes.
-Recurring cast colors: the calm/quiet "you" character wears slate blue (#5E7486); the loud/struggling character wears terracotta (#C4663A); the other person in a conversation wears mustard (#D9A93A); a fourth character can wear sage green (#8C9A5B).
+CHARACTERS: Minimalist bobblehead stick figures — oversized perfectly round white head, thick near-black ink outline, soft grey shading crescent on the right side of the head, two dot eyes, expressive eyebrows, small curved mouth, thin single-line arms and legs, simple solid-color tunic body. Emotion shown through eyebrows, mouth shape, sweat drops, motion ticks and squiggles. Background people are faceless flat olive or ochre silhouettes.
+Recurring cast colors: the calm/quiet "you" character wears slate blue (#5E7486); the loud/struggling character wears terracotta (#C4663A); the other person in a conversation wears mustard (#D9A93A); the anxious/stuck character wears sage green (#8C9A5B). When the script talks about "your brain", show a personified brain doodle with a muted pink-terracotta outline, tiny stick limbs, dot eyes and expressive brows. These colors never change between videos.
 
 SYMBOL SHORTHAND (use when it fits): scribble thought clouds for confusion, starburst speech bubbles with "!?!" for conflict, brick-red X marks for "wrong," arrows, clocks/stopwatches for time, lightbulbs for ideas, small hearts for liking, padlocks for "closed," empty speech bubbles for silence.
 
