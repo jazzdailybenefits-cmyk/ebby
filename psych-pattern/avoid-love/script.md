@@ -2,17 +2,17 @@
 
 ## Chapter 1: The thing you keep not doing
 
-The average American has around five hours of free time every day. And more than half of it goes to one thing. Watching TV. Five hours. Most of it, on a screen.
+You can love something for years and still avoid it almost every single day. Not because you've stopped loving it. Sometimes, because you love it.
 
-And usually, not because TV is anyone's favorite thing.
+Think about the guitar in the corner. The sketchbook in the drawer. The running shoes you walk past every morning. You have a free evening. Nothing in your way. And somehow, two hours later, you're still on your phone. Then the guilt kicks in. If I really loved it, wouldn't I just do it?
 
-You probably know this feeling. There's something you genuinely love doing. Playing guitar. Drawing. Running. Writing. Cooking a real meal. You have the time. You have the evening free. And somehow, you end up on your phone instead. Again. So if you love it, why is it so hard to start?
+Here's what nobody tells you. In one famous study, kids who loved drawing were rewarded for it. Afterwards, they drew about half as much. Half. Rewarding them made them draw less.
 
-It's not laziness. And it's not that you secretly don't care. It's your brain, following a few rules nobody ever told you about.
+Your brain has some strange rules about the things you love. And right now, they're working against you. Not because you're lazy. Because nobody ever showed you the rules.
 
-So in the next few minutes, I'm going to show you why you avoid the things you love, what's really going on in your brain when you do, and how to make starting almost effortless. One of those fixes involves moving a guitar about twenty seconds. It sounds like a joke. It isn't.
+So in the next few minutes, I'm going to show you the four hidden reasons you avoid what you love, why your brain gets it so wrong, and how to make starting almost effortless. One of those fixes involves moving a guitar about twenty seconds. It sounds like a joke. It isn't.
 
-Welcome to Psych Pattern. Let's start with the cold water.
+Welcome to Psych Pattern. Let's start at the edge of the pool.
 
 ## Chapter 2: The edge of the pool
 
@@ -78,7 +78,7 @@ But protecting it this way slowly takes it from you. And sometimes, the pressure
 
 Reason number four. Someone, maybe you, turned it into a job.
 
-In a famous study from the 1970s, researchers found preschoolers who loved drawing with markers. Some were promised a certificate with a gold seal and a ribbon if they drew. Others just drew. Then, a week or two later, the markers were put out again during free play.
+Remember the kids from the start? In that study, from the 1970s, researchers found preschoolers who loved drawing with markers. Some were promised a certificate with a gold seal and a ribbon if they drew. Others just drew. Then, a week or two later, the markers were put out again during free play.
 
 The kids who'd been promised a reward spent about half as much time drawing as before. The kids who never expected a reward kept drawing happily.
 

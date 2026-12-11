@@ -26,7 +26,8 @@ Ages 18–40, mostly US. Students, young professionals, self-improvers, overthin
 Each chapter starts with a heading "## Chapter N: Title". Chapter titles are short (2–6 words) because they become the YouTube chapter list. Numbered body chapters use the format "Habit 1: …", "Reason 1: …", "Step 1: …", or "Sign 1: …".
 
 Chapter 1: HOOK (~170 words, first ~60 seconds)
-  a. Sentence one: a striking real number or counterintuitive claim, stated as fact.
+  a. Sentence one must stop the scroll: a striking real number, a counterintuitive claim, or a paradox the viewer feels personally ("You can love something for years and still avoid it every day."). Never open with a dry statistic, a definition, or a greeting.
+     Hook test: the first 3 sentences must create a question the viewer needs answered. Within the first 30 seconds include one surprising research result or twist (people expected X, reality was Y), stated in one or two short lines.
   b. Immediate reframe or emphasis ("Not some of it. Most of it.").
   c. A relatable second-person moment the viewer instantly recognizes.
   d. Name the hidden cause (the brain, a script, a habit, a lesson) — never blame the viewer.
