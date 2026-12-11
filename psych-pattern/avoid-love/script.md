@@ -22,7 +22,7 @@ So you stand there. You dip a toe. You check your phone. Maybe you'll swim tomor
 
 That's what loving something actually feels like, most of the time. The activity is warm. Getting in is cold.
 
-Your brain doesn't judge activities by how good they feel in the middle. It judges them by how they feel right at the start. And the start of anything worth doing has a cost. You have to set things up. You have to focus. You have to switch from resting to effort. Psychologists call this kind of thing a switching cost. It's small, but your brain notices it every single time.
+Your brain doesn't judge activities by how good they feel in the middle. It judges them by how they feel right at the start. And the start of anything worth doing has a cost. You have to set things up. You have to focus. You have to switch from resting to effort.
 
 Scrolling has no cold water. You're already in. No setup, no focus, no awkward first minute.
 
@@ -94,7 +94,7 @@ This is the one I promised you at the start. The guitar.
 
 Happiness researcher Shawn Achor tells a story about wanting to practice guitar every day. He loved playing. So he bought a guitar, and then barely touched it. It sat in his closet. About twenty seconds away.
 
-So he tried an experiment. He took the guitar out of the closet and put it on a stand in the middle of his living room. Same guitar. Same person. The only difference was that starting now took zero seconds instead of twenty.
+So he tried an experiment. He took the guitar out of the closet and put it on a stand in the middle of his living room. The only difference was that starting now took zero seconds instead of twenty.
 
 He played almost every day.
 
