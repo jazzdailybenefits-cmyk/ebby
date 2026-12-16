@@ -2,13 +2,15 @@
 
 ## Chapter 1: The small stuff
 
-In the early 1980s, psychologists found something strange. The small daily hassles, the lost keys, the traffic, the pile of unanswered messages, predicted people's stress better than major life events did. Not the divorce. Not the lost job. The small stuff.
+Your life probably isn't hard because of one big thing. It's hard because of a hundred small ones.
 
-Think about your own week. It probably wasn't one big disaster that wore you down. It was a hundred little things. The decision you kept putting off. The task you meant to do in five minutes, three days ago. The worry you carried into bed.
+The message you still haven't answered. The decision you keep pushing to tomorrow. The task that would take two minutes, that's been sitting there for two weeks. None of them are heavy. But you're carrying all of them. At the same time. Every single day.
 
-None of them felt heavy on their own. Together, they made life feel hard.
+And then you wonder why you're exhausted when nothing big even happened.
 
-And here's the good news. If small things make life harder, small rules can make it easier.
+Here's what most people never realize. When psychologists compared the big events in people's lives with the small daily hassles, the small hassles predicted their stress better. Not the breakup. Not the lost job. The small stuff. The small stuff is what wears you down.
+
+Which means the fix doesn't have to be big either.
 
 So in the next few minutes, I'm going to give you ten simple rules, each backed by psychology, that quietly remove that weight. None of them take more than a few minutes. And one of them involves a former president's wardrobe. It sounds like trivia. It might be the most useful rule on the list.
 
