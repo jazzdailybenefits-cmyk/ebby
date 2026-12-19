@@ -1,18 +1,20 @@
 # The Psychology of Never Fitting In
 
-## Chapter 1: The ball game
+## Chapter 1: The room
 
-Scientists once made a very simple computer game. Three players. One ball. You toss it to each other.
+You know the room I'm talking about.
 
-At first, everyone gets a turn. Then, after a few throws, the other two players stop throwing the ball to you. They just pass it back and forth. And you watch.
+Everyone's laughing. Everyone seems to know each other. Little groups, already closed, like circles with no door. And you're standing near the wall, holding a drink you don't want, checking your phone so you look busy.
 
-That's it. A cartoon ball. Two strangers you will never meet.
+You smile. You nod. You think of something to say, and by the time you're ready, the moment is gone.
 
-And people felt hurt. Really hurt. Their mood dropped. They felt like they didn't matter. And in brain scans, being left out showed up in some of the same places as physical pain.
+And on the way home, the same quiet question comes back. What is wrong with me?
 
-It even happened when people were told the other players were only a computer.
+Here's what I want you to know. Scientists once made people play a simple computer game where two strangers stopped passing them a ball. That's all. And it hurt. In brain scans, being left out showed up in some of the same places as physical pain. Even when people knew the other players were only a computer.
 
-So if you've ever stood in a room full of people and felt like you didn't belong… and it hurt more than you could explain… I want you to hear this first. You're not too sensitive. You're human.
+So that ache you feel? It's not you being too sensitive. It's you being human.
+
+And here's the part nobody tells you. Some of the people in that room were feeling exactly the same way.
 
 So in the next few minutes, I want to show you why some of us feel like we never fit in, what's really going on underneath, and how to find the people who feel like home. And there's one number that might change how you see friendship. It's how many hours it takes to turn a stranger into a friend.
 
