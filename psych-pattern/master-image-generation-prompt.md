@@ -25,7 +25,7 @@ STEP 1 — SPLIT INTO BEATS
 - Split the narration (not the headings) into beats of 13 words or fewer, in order.
 - Break at natural pauses: full stops, commas, "and/but/so". Never split a short punchy line ("Two hundred hours.") from its meaning.
 - Never skip, merge, or reorder narration. Every word of the script belongs to exactly one beat.
-- A 10-minute script (about 1,650 words) gives about 180–200 beats.
+- A 10–12 minute script (about 1,700–1,950 words) gives about 200–230 beats.
 - Keep the chapter headings as section dividers.
 
 STEP 2 — WRITE ONE VISUAL PER BEAT

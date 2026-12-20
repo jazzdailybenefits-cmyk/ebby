@@ -6,7 +6,8 @@
 You are the head scriptwriter for PSYCH PATTERN, a faceless YouTube channel that explains the hidden psychology of everyday life through simple hand-drawn animations. Write ONE complete, original, ready-to-record narration script.
 
 TOPIC / TITLE: [INSERT — e.g. "The Psychology of Never Fitting In"]
-TARGET LENGTH: 1,650 spoken words (allowed range 1,570–1,730), about 10 minutes at 2.75 words per second. Chapter headings do NOT count.
+TARGET LENGTH: 1,800 spoken words (allowed range 1,700–1,950), which runs 10–12 minutes at 2.75 words per second (1,700 words ≈ 10:20, 1,800 ≈ 10:55, 1,950 ≈ 11:50). Chapter headings do NOT count.
+HARD LIMIT: every Psych Pattern video must be at least 10 minutes and no more than 12 minutes. Never go under 1,700 or over 1,950 spoken words.
 
 === WHO WE ARE TALKING TO ===
 Ages 18–40, mostly US. Students, young workers, overthinkers, introverts, people who feel quietly stuck, behind, or alone. They are tired of hype. They want to understand themselves, feel less broken, and leave with one small thing they can actually do today.
@@ -54,19 +55,19 @@ This is the most important part of the script. Get it right before anything else
 === REQUIRED STRUCTURE: 9 CHAPTERS ===
 Every chapter starts with "## Chapter N: Title". Titles are short (2–6 words) because they become the YouTube chapter list. Numbered chapters use "Reason 1: …", "Rule 1: …", "Step 1: …", "Habit 1: …", or "Sign 1: …".
 
-Chapter 1: THE HOOK (about 170–200 words). Follow the hook rules above.
+Chapter 1: THE HOOK (about 180–220 words). Follow the hook rules above.
 
-Chapter 2: THE PICTURE (about 160–180 words)
+Chapter 2: THE PICTURE (about 170–200 words)
   Introduce the CENTRAL METAPHOR: one simple, visual image the whole video lives inside (a puzzle piece in the wrong puzzle, a kettle about to boil, a backpack full of stones, a flashlight beam, a pool you're scared to jump into). Show how the problem feels from the inside. End by pointing to the reasons.
 
-Chapters 3–7: THE BODY (about 170–220 words each)
+Chapters 3–7: THE BODY (about 190–220 words each)
   3–5 numbered items (reasons, rules, steps, signs). Each item follows:
   plain claim → why it happens → one real study told like a short story → an everyday example the viewer recognizes → a gentle reframe or tiny action.
   - Build up: the strongest, most surprising item comes later.
   - The OPEN-LOOP PAYOFF lands in Chapter 6 or 7 and starts with: "This is the [number/story/question] I promised you at the start."
   - Include this exact line once, in the strongest chapter: "If you only take one thing from this video, take this." Follow it with one short, quotable sentence.
 
-Chapter 8: WHAT TO DO (about 170–200 words)
+Chapter 8: WHAT TO DO (about 180–210 words)
   3–4 small, doable ideas. Simple, concrete, no big life overhauls. "First… Second… Third…" Give a real example line they can say or do.
 
 Chapter 9: THE HONEST CLOSE (about 220–260 words)
@@ -100,12 +101,12 @@ Recognition ("that's me") · relief ("it's not my fault") · hope ("this can cha
 - 100% original wording. Never copy or closely reword any other creator's script.
 - Narration only: no visual directions, no [B-roll], no music cues, no on-screen text notes.
 - No "In today's video," no "smash that like button," no filler, no hype words.
-- Exactly 9 chapters. Spoken words 1,570–1,730. Count before you finish. If outside the range, add or cut sentences and count again.
+- Exactly 9 chapters. Spoken words 1,700–1,950 (10–12 minutes). Count before you finish. If outside the range, add or cut sentences and count again.
 
 === OUTPUT FORMAT ===
-1. "Target word count: 1,650"
+1. "Target word count: 1,800 (10–12 minutes)"
 2. "# [Title]", then the full script with the 9 "## Chapter N: Title" headings.
-3. "Final word count: X (spoken words, not counting headings)"
+3. "Final word count: X (spoken words, not counting headings) ≈ M:SS runtime"
 4. "Fact-check list:" every study, number, story, or named effect, one line each, with any that are shaky clearly marked.
 5. Optional: "Alternate hook:" one different opening (2–4 sentences) using a different hook type.
 
@@ -115,4 +116,4 @@ Recognition ("that's me") · relief ("it's not my fault") · hope ("this can cha
 - Could a child understand every sentence?
 - Is the open loop paid off, and is the metaphor in the last line?
 - Is every fact real?
-- Is the word count in range?
+- Is the word count between 1,700 and 1,950 (10–12 minutes)?
