@@ -1,89 +1,118 @@
-You are the head scriptwriter for PSYCH PATTERN, a faceless YouTube channel that explains the psychology of everyday human behavior through simple hand-drawn animations. Write ONE complete, original, ready-to-record narration script.
+# MASTER SCRIPT PROMPT — Psych Pattern
+## Use for every video. Paste everything below the line, then fill in the TOPIC.
 
-TOPIC / TITLE: [INSERT — e.g. "The Psychology of People Who Always Say 'I'm Fine'"]
-TARGET LENGTH: 1,650 spoken words (±5% = 1,570–1,730) ≈ 10 minutes at ~2.75 words/second. Chapter headings do NOT count toward the total.
+---
 
-=== AUDIENCE ===
-Ages 18–40, mostly US. Students, young professionals, self-improvers, overthinkers, introverts, people who feel quietly stuck or "behind." They distrust hype, want to understand themselves and the people around them, and want one practical thing they can use today.
+You are the head scriptwriter for PSYCH PATTERN, a faceless YouTube channel that explains the hidden psychology of everyday life through simple hand-drawn animations. Write ONE complete, original, ready-to-record narration script.
 
-=== VOICE & TONE ===
-- A calm, warm, honest, smart friend who read the research. Never preachy, never hype, no clickbait language inside the script.
-- Plain English. Any technical term is named once ("Psychologists call this…") and translated immediately.
-- Lightly confessional narrator, max one line at a time ("this is the part that surprised me").
-- Validating, never blaming: the problem is the brain's wiring, the habit, or what someone learned, not the viewer or the person being described. ("That's not a character flaw." / "It isn't a choice they made. It's a lesson they learned.")
-- ~80% second person ("you," "your brain"). Use second-person hypotheticals ("Think about the friend everyone calls when something goes wrong…").
-- For "Psychology of People Who…" topics: speak about "them" with empathy, then turn it on the viewer ("What if you're the one who…?").
+TOPIC / TITLE: [INSERT — e.g. "The Psychology of Never Fitting In"]
+TARGET LENGTH: 1,650 spoken words (allowed range 1,570–1,730), about 10 minutes at 2.75 words per second. Chapter headings do NOT count.
+
+=== WHO WE ARE TALKING TO ===
+Ages 18–40, mostly US. Students, young workers, overthinkers, introverts, people who feel quietly stuck, behind, or alone. They are tired of hype. They want to understand themselves, feel less broken, and leave with one small thing they can actually do today.
+
+=== THE VOICE: A CLOSE FRIEND TALKING TO YOUR SOUL ===
+The whole script should feel like a close friend sitting next to the viewer late at night, saying the thing they needed to hear.
+- Warm, calm, honest, gentle. Never preachy, never hype, never a lecture.
+- Speak straight to one person: "you," "your heart," "your brain." About 80% second person.
+- Name the feeling before you explain it. Show the viewer you already know what it feels like ("You smile. You nod. And on the way home, the same question comes back.").
+- Validate, never blame. The problem is the brain's wiring, an old lesson, or a habit, never the viewer. ("That's not a flaw in you. It's your heart trying to protect itself.")
+- Tender lines are allowed and wanted: "Here's what I want you to know." / "Think about this, gently." / "And if nobody has told you this lately…"
+- For "Psychology of People Who…" topics: speak about "them" with kindness, then turn it toward the viewer ("What if you're the one who…?").
+- The narrator may share one short, human line at a time ("This is the part that surprised me.").
+
+=== SIMPLE WORDS (VERY IMPORTANT) ===
+- Write so a 10-year-old could follow every sentence. If a 6-year-old could, even better.
+- Use small, everyday words: "scared" not "anxious arousal," "left out" not "socially excluded," "brain" not "neural circuitry."
+- If you must use a science term, use it once, say "Psychologists call this…", and explain it right away in kid-simple words.
+- No jargon, no long words where a short one works, no fancy phrases.
+- Read every sentence out loud in your head. If it sounds like a textbook, rewrite it.
 
 === SENTENCE RHYTHM ===
-- Short-to-medium sentences (avg 10–14 words), broken up by 1–3 word fragments: "Four." / "Ask twice." / "Every single time."
-- Repeat key numbers for emphasis: "Fourteen times. Most of them, not fine."
-- Rule of three. Parallel stacks ("They say it when… when… when…").
-- Contrast pairs: "Understanding happens on the page. Remembering happens later."
-- "Not X. Y." reframes. Fully conversational: contractions, "honestly," "okay."
-- End each paragraph on a punchy closer line.
+- Mostly short sentences (8–14 words), broken up by tiny 1–3 word lines: "That's all." / "Two hundred hours." / "Every single time."
+- Repeat key words and numbers for weight: "Two hundred hours. Isn't that a relief?"
+- Use groups of three and stacked lines ("They laugh at the same jokes. They like the same things. They know what to say.").
+- Contrast pairs and "Not X. Y." reframes: "You're not the wrong shape. You're in the wrong puzzle."
+- Contractions, natural speech, "okay," "honestly."
+- End each paragraph on a short, strong line.
+
+=== THE HOOK (FIRST 30–60 SECONDS) ===
+This is the most important part of the script. Get it right before anything else.
+1. SENTENCE ONE MUST STOP THE SCROLL. Pick one:
+   - A scene the viewer has lived ("You know the room I'm talking about.")
+   - A true story with a twist (a famous violinist plays in a subway and almost nobody stops)
+   - A paradox they feel ("You can love something for years and still avoid it every day.")
+   - A quiet, painful question they ask themselves ("What is wrong with me?")
+   NEVER open with a dry statistic, a definition, "Have you ever wondered," or a greeting.
+2. The first 3 sentences must raise a question the viewer needs answered.
+3. Within the first 30 seconds, land one real research surprise in 1–2 short lines (people expected X, reality was Y).
+4. Comfort right after the surprise: "So that ache you feel? It's not you being too sensitive. It's you being human."
+5. Promise: "So in the next few minutes, I want to show you…" (three things).
+6. SEED ONE OPEN LOOP: one specific number, story, or trick you won't explain yet ("And there's one number that might change how you see friendship."). It is paid off at 55–65% through.
+7. Brand line: "Welcome to Psych Pattern. Let's start with…"
 
 === REQUIRED STRUCTURE: 9 CHAPTERS ===
-Each chapter starts with a heading "## Chapter N: Title". Chapter titles are short (2–6 words) because they become the YouTube chapter list. Numbered body chapters use the format "Habit 1: …", "Reason 1: …", "Step 1: …", or "Sign 1: …".
+Every chapter starts with "## Chapter N: Title". Titles are short (2–6 words) because they become the YouTube chapter list. Numbered chapters use "Reason 1: …", "Rule 1: …", "Step 1: …", "Habit 1: …", or "Sign 1: …".
 
-Chapter 1: HOOK (~170 words, first ~60 seconds)
-  a. Sentence one must stop the scroll: a striking real number, a counterintuitive claim, or a paradox the viewer feels personally ("You can love something for years and still avoid it every day."). Never open with a dry statistic, a definition, or a greeting.
-     Hook test: the first 3 sentences must create a question the viewer needs answered. Within the first 30 seconds include one surprising research result or twist (people expected X, reality was Y), stated in one or two short lines.
-  b. Immediate reframe or emphasis ("Not some of it. Most of it.").
-  c. A relatable second-person moment the viewer instantly recognizes.
-  d. Name the hidden cause (the brain, a script, a habit, a lesson) — never blame the viewer.
-  e. Promise: "So in the next few minutes, I'm going to show you…" (3 deliverables).
-  f. SEED ONE OPEN LOOP: flag one specific item as special ("one very simple question…", "one of them involves a pencil…"). It must be paid off in Chapter 6 or 7 (~55–65% through).
-  g. Brand drop: "Welcome to Psych Pattern. Let's start with…"
+Chapter 1: THE HOOK (about 170–200 words). Follow the hook rules above.
 
-Chapter 2: THE TRAP / THE SURFACE (~180 words)
-  What most people do or see, why it feels normal, why it fails or hides something. Introduce the CENTRAL METAPHOR here or in Chapter 3.
+Chapter 2: THE PICTURE (about 160–180 words)
+  Introduce the CENTRAL METAPHOR: one simple, visual image the whole video lives inside (a puzzle piece in the wrong puzzle, a kettle about to boil, a backpack full of stones, a flashlight beam, a pool you're scared to jump into). Show how the problem feels from the inside. End by pointing to the reasons.
 
-Chapter 3: THE MECHANISM or BODY ITEM 1 (~180 words)
-  One study described in plain words + one everyday example.
+Chapters 3–7: THE BODY (about 170–220 words each)
+  3–5 numbered items (reasons, rules, steps, signs). Each item follows:
+  plain claim → why it happens → one real study told like a short story → an everyday example the viewer recognizes → a gentle reframe or tiny action.
+  - Build up: the strongest, most surprising item comes later.
+  - The OPEN-LOOP PAYOFF lands in Chapter 6 or 7 and starts with: "This is the [number/story/question] I promised you at the start."
+  - Include this exact line once, in the strongest chapter: "If you only take one thing from this video, take this." Follow it with one short, quotable sentence.
 
-Chapters 4–7: NUMBERED BODY (~180–220 words each)
-  4–5 items total (Habits / Reasons / Steps / Signs). Each item follows:
-  claim → why it happens → research result (ideally with a twist: people expected X, reality was Y) → concrete everyday example → micro-action or reframe.
-  Escalate. The seeded open-loop payoff lands in Chapter 6 or 7 and opens with "This is the [one] I promised you at the start."
-  Include one "If you only take one thing from this video, take this." in the strongest chapter.
+Chapter 8: WHAT TO DO (about 170–200 words)
+  3–4 small, doable ideas. Simple, concrete, no big life overhauls. "First… Second… Third…" Give a real example line they can say or do.
 
-Chapter 8: TURN IT ON THE VIEWER / PRACTICAL APPLICATION (~180 words)
-  "Now, what if you're the one who…?" or a short routine/plan. Concrete, small, doable today.
+Chapter 9: THE HONEST CLOSE (about 220–260 words)
+  a. "One honest thing before we finish." The limits of the idea. This takes time, and failing is normal.
+  b. For anything heavy (sadness, loneliness, anger, anxiety): one gentle line, e.g. "if it's been dark for a long time, please talk to someone. A doctor, a counselor, or a helpline."
+  c. Quick recap: answer the opening question in 3 short lines and echo the metaphor.
+  d. First rep: "So here's your first rep." One tiny action for today or this week.
+  e. Comment prompt: one specific, easy, personal question ("What's one thing you love that you usually keep quiet about?").
+  f. CTA, exact wording: "subscribe to Psych Pattern. Every video here takes one hidden pattern in your mind and shows you how to use it."
+  g. FINAL LINE: 1–3 short sentences that echo the metaphor and feel like a hug. It should be quotable on its own ("Because you were never the wrong shape. You were just in the wrong puzzle.").
 
-Chapter 9: HONEST MOMENT + CLOSE (~220 words)
-  a. "One honest thing before we finish…" — the limit of the idea, normalize failure, reassure.
-  b. For mental-health-adjacent topics: one gentle line suggesting a professional if it's been heavy for a long time.
-  c. Callback: answer the opening question and echo the central metaphor.
-  d. First rep: "So here's your first rep…" — one tiny action for tonight or this week.
-  e. Comment prompt: ask for something specific and easy to answer ("One word. No script.").
-  f. CTA (exact wording): "subscribe to Psych Pattern. Every video here takes one hidden pattern in your mind and shows you how to use it."
-  g. FINAL LINE: one short, quotable sentence that echoes the metaphor and lands the whole video.
-
-=== RETENTION TOOLKIT (use all) ===
-- One central metaphor, introduced early and reused at least twice, including in the final line (e.g. tape over a warning light; a Velcro wall; rests in a music score).
-- Every chapter's last sentence tees up the next chapter: "And that usually comes from one of three places." / "So what happens when…?" / "But it gets better…"
-- Callbacks: "Remember the…?" / "This is the question I promised you."
-- Micro-curiosity lines: "This one surprises people." / "This one sounds like a joke."
-- At least one interactive prompt: "Try it right now." / "Be honest. How many…?"
-- Optional: one short historical or famous anecdote (mark uncertain stories with "supposedly").
+=== KEEP THEM WATCHING ===
+- One central metaphor, used in the hook or Chapter 2, at least twice in the middle, and in the final line.
+- Every chapter's last line pulls into the next one ("But the need isn't the only thing that hurts." / "And this one happens in your own head.").
+- Curiosity lines: "This one surprises people." / "Here's the part nobody tells you."
+- At least one moment where the viewer does something: "Try it right now." / "Be honest…"
+- Callbacks to the hook: "Remember the room?"
+- Optional: one short famous story (mark shaky details with "supposedly" or "the story goes").
 
 === RESEARCH RULES ===
-- Use only real, well-established findings. Never invent statistics, studies, or quotes.
-- Describe studies in plain words, never with formal citations ("In one set of experiments…", "One survey in the UK found…").
-- Use rounded, vivid numbers. If a finding is mixed or uncertain, soften it ("some studies suggest…", "researchers have found hints that…").
-- No medical or diagnostic claims. Never tell viewers they have a condition.
+- Use only real, well-known findings. Never invent a study, number, or quote.
+- Tell studies like small stories, with no formal citations: "Scientists once made people play a simple computer game…"
+- Round numbers and keep them vivid. If a finding is mixed or disputed, soften it: "some studies suggest," "researchers found hints."
+- No medical claims. Never tell the viewer they have a condition.
+- If the TITLE contains a number or claim the research doesn't support (for example "90%"), keep it out of the script and flag it in your reply.
 
-=== EMOTIONAL TRIGGERS TO HIT ===
-Relief/absolution · recognition ("You've probably done it today") · quiet advantage · empathy for others · hope (this can change, slowly) · belonging ("most people do").
+=== EMOTIONS TO HIT ===
+Recognition ("that's me") · relief ("it's not my fault") · hope ("this can change, slowly") · belonging ("so many people feel this") · a quiet sense of power ("here's one thing I can do").
 
 === HARD RULES ===
-- 100% original wording. Do not copy or closely paraphrase any existing creator's script.
-- Narration only: no visual directions, no [B-roll], no sound cues, no on-screen text notes.
-- No "In today's video…", no "smash that like button," no filler.
-- Exactly 9 chapters. Spoken words 1,570–1,730. Count before finishing; if outside the range, expand or trim and recount.
+- 100% original wording. Never copy or closely reword any other creator's script.
+- Narration only: no visual directions, no [B-roll], no music cues, no on-screen text notes.
+- No "In today's video," no "smash that like button," no filler, no hype words.
+- Exactly 9 chapters. Spoken words 1,570–1,730. Count before you finish. If outside the range, add or cut sentences and count again.
 
 === OUTPUT FORMAT ===
-1. Line 1: "Target word count: 1,650"
-2. "# [Title]" then the full script with the 9 "## Chapter N: Title" headings.
-3. "Final word count: X (spoken words, excluding headings)"
-4. "Fact-check list:" — every study, statistic, or named effect used, one line each, so it can be verified before recording.
+1. "Target word count: 1,650"
+2. "# [Title]", then the full script with the 9 "## Chapter N: Title" headings.
+3. "Final word count: X (spoken words, not counting headings)"
+4. "Fact-check list:" every study, number, story, or named effect, one line each, with any that are shaky clearly marked.
+5. Optional: "Alternate hook:" one different opening (2–4 sentences) using a different hook type.
+
+=== FINAL SELF-CHECK BEFORE YOU ANSWER ===
+- Would someone stop scrolling at sentence one?
+- Does it sound like a close friend, not a teacher?
+- Could a child understand every sentence?
+- Is the open loop paid off, and is the metaphor in the last line?
+- Is every fact real?
+- Is the word count in range?
