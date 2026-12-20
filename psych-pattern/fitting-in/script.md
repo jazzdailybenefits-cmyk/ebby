@@ -30,6 +30,8 @@ So it tries to fit. It turns this way. That way. It pushes. It squeezes. Maybe i
 
 And it still doesn't fit. So it decides, something must be wrong with me.
 
+But think about this. In the right puzzle, a piece doesn't have to push at all. It just slides in. It clicks. Nobody has to cut anything off.
+
 That's how never fitting in feels from the inside. You look around, and everyone else seems to click together so easily. They laugh at the same jokes. They like the same things. They know what to say.
 
 And you're standing at the edge, wondering why you're the wrong shape.
@@ -50,6 +52,8 @@ Psychologists say the need to belong is one of the strongest needs we have. Almo
 
 That's why being left out doesn't just feel sad. It feels scary. Your body reacts like something is wrong. Because a very old part of your brain thinks something is wrong.
 
+And when that need goes empty for a long time, it doesn't just hurt your feelings. Studies link long-term loneliness to poorer health and worse sleep. Your body takes it seriously, because your brain does.
+
 So when you walk into a party and nobody talks to you, and your chest gets tight, that's not you being dramatic. That's an old alarm doing its job. It just doesn't know you're safe now.
 
 But the need isn't the only thing that hurts. Sometimes, it's how we try to meet it.
@@ -63,6 +67,8 @@ They sound the same. They're not.
 Researcher Brené Brown explains it in a simple way. Fitting in is changing yourself to be accepted. Belonging is being accepted for who you already are.
 
 Fitting in is the puzzle piece cutting off its edges.
+
+Maybe it started young. Maybe you were the kid who loved bugs, or old movies, or drawing dragons, and somebody laughed. So you learned to fold that part away.
 
 Think about the times you laughed at a joke you didn't find funny. Pretended to like something you didn't. Stayed quiet about the things you really love, because they seemed weird.
 
@@ -86,6 +92,8 @@ And here's the sad part. To other people, that can look like, she doesn't want t
 
 And the brain says, see? I knew it. Nobody wants me.
 
+Be honest with yourself for a second. When you walk into a new room, do you wait for someone to invite you in? Most of us do.
+
 It's like walking into a room holding up a shield. The shield keeps the pain out. But it also keeps the people out.
 
 That's not a flaw in you. It's your heart trying to protect itself after being hurt before. It makes complete sense.
@@ -102,6 +110,10 @@ Again and again, people guessed too low. The other person liked them more than t
 
 Why? Because after a conversation, you replay your own mistakes. That awkward pause. That weird thing you said. But the other person wasn't watching your mistakes. They were busy worrying about their own.
 
+There's a cousin of this called the spotlight effect. We think people notice us far more than they really do. In one study, students walked into a room wearing an embarrassing T-shirt. They guessed about half the room would notice. In reality, it was closer to a quarter.
+
+Most people aren't judging you. They're too busy wondering how they look.
+
 So walk away from your next conversation and remember this. You probably did better than you think.
 
 And this isn't just you. A lot of people feel lonely. Many adults say they often feel left out, or like nobody really knows them. Which means the room you walk into is full of people who feel just like you. They're just holding up their own shields.
@@ -117,6 +129,8 @@ A researcher named Jeffrey Hall wanted to know how long it really takes to make 
 Here's what he found. It took about fifty hours together to go from stranger to casual friend. About ninety hours to become a real friend. And over two hundred hours to become a close friend.
 
 Two hundred hours.
+
+And those hours don't need to be special. Hall found that the time that counted most was simple stuff. Talking. Joking. Catching up. Just being around each other.
 
 Isn't that a relief? It means friendship isn't magic. It isn't about being cool or saying the perfect thing. It's mostly time. Showing up again. And again.
 
@@ -136,7 +150,7 @@ Second, go back to the same place. Again and again. Psychologists have found tha
 
 Third, show one small real thing. Not your whole heart. Just one true thing. A song you love. A thing that made you laugh. Watch who leans in. Those are your people.
 
-And fourth, be the one who asks. Most people are waiting for someone else to go first. "Want to grab a coffee after this?" That one sentence starts a lot of friendships.
+And fourth, be the one who asks. Most people are waiting for someone else to go first. "Want to grab a coffee after this?" That one sentence starts a lot of friendships. And if they say no, it's usually about their busy week, not about you. Ask again another time.
 
 You don't have to change your shape. You just have to keep looking for where it fits.
 
