@@ -52,7 +52,7 @@ Think about the last time you got something you really wanted. New shoes. A new 
 
 Many scientists think your brain does this for a reason. A long time ago, it may have helped us survive. If you stayed happy forever with one berry bush, you'd stop looking for food. So the brain keeps resetting, so you keep moving.
 
-There's a famous old study about this. Researchers talked to people who had won big money in the lottery, about a year after their win. You'd think they'd still be over the moon. But they weren't much happier than people who hadn't won at all.
+There's a famous old study about this. Researchers talked to people who had won big money in the lottery, a few months after their big win. You'd think they'd still be over the moon. But they weren't much happier than people who hadn't won at all.
 
 One writer even gave this a name. The arrival fallacy. It's the belief that when you finally arrive, when you get the thing, you'll be happy for good.
 
