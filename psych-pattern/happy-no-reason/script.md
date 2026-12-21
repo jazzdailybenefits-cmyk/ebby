@@ -50,9 +50,9 @@ Psychologists call this hedonic adaptation. That's just a fancy way of saying: t
 
 Think about the last time you got something you really wanted. New shoes. A new phone. A raise. The first day, it felt amazing. The first week, still nice. And a few months later? It was just your phone.
 
-Your brain does this on purpose. A long time ago, it helped us survive. If you stayed happy forever with one berry bush, you'd stop looking for food. So the brain keeps resetting, so you keep moving.
+Many scientists think your brain does this for a reason. A long time ago, it may have helped us survive. If you stayed happy forever with one berry bush, you'd stop looking for food. So the brain keeps resetting, so you keep moving.
 
-There's a famous old study about this. Researchers talked to people who had won big money in the lottery. You'd think they'd be over the moon for years. But after a while, they weren't much happier than people who hadn't won at all.
+There's a famous old study about this. Researchers talked to people who had won big money in the lottery, about a year after their win. You'd think they'd still be over the moon. But they weren't much happier than people who hadn't won at all.
 
 One writer even gave this a name. The arrival fallacy. It's the belief that when you finally arrive, when you get the thing, you'll be happy for good.
 
@@ -110,7 +110,7 @@ This one surprises people.
 
 We think happiness comes from big moments. The wedding. The trip. The promotion. The day everything changes.
 
-But psychologists who studied happiness found something different. What matters most isn't how big your happy moments are. It's how often you have them.
+But research suggests something different. What matters most isn't how big your happy moments are. It's how often you have them.
 
 Lots of small, good moments beat a few huge ones.
 
@@ -138,7 +138,7 @@ One of them was almost too easy. Every night, for one week, write down three goo
 
 That's it. Three good things. One week.
 
-Here's what they found. People who did it felt happier, and the good feeling didn't fade after the week ended. Many of them kept feeling better a month later. Three months later. Even six months later.
+Here's what they found. People who did it felt happier, and the good feeling didn't fade after the week ended. Many of them kept feeling better a month later. Three months later. Even six months later. Especially the people who liked it so much, they kept doing it on their own.
 
 Why does it work? Because your brain is built to notice problems. It's a smoke alarm. Great at spotting danger. Not so great at spotting good things.
 
