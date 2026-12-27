@@ -12,7 +12,7 @@ Be honest. Was it the same promise you made the year before? And maybe the year 
 
 Same goals. Same fresh start. And somehow, the same year.
 
-If that stings a little, I want you to hear this first. You're not lazy. You're not weak. And you're definitely not the only one.
+If that stings a little, hear this first. You're not lazy. You're not weak. And you're definitely not the only one.
 
 In one long study, researchers followed people who made New Year's promises. After one week, about three out of four were still going. Two years later? Fewer than one in five.
 
@@ -33,8 +33,6 @@ Every day, you walk across it to get somewhere. At first, there's no path. Just 
 But you take the same way every day. Same steps. Same corner. And slowly, the grass gets pressed down. Then it wears away. And one day, there's a little dirt path, right where your feet always go.
 
 Once that path is there, it's so easy to follow. You don't even think about it. Your feet just go.
-
-Even on the day you decide to walk a new way, you look down… and there you are. Back on the old path.
 
 That's what a repeating year really is. It's not one big bad choice. It's a field full of old paths. The way you wake up. The way you scroll. The way you talk to yourself.
 
@@ -90,13 +88,13 @@ But even when we know this, something pulls us back. And it lives in the part of
 
 Reason number three. Your brain likes what it knows, even when what it knows isn't good for you.
 
-Psychologists have found that people tend to stick with whatever they already have, even when something better is right there. They even have a name for it. Status quo bias. That's just a fancy way of saying: we like things to stay the same.
+Psychologists have found that people tend to stick with whatever they already have, even when something better is right there. They call it status quo bias. That's just a fancy way of saying: we like things to stay the same.
 
 Because to an old part of your brain, familiar means safe. New means unknown. And unknown might be dangerous.
 
 That's why the old path feels comfortable, even when it hurts. Your brain isn't trying to ruin your life. It's trying to keep you somewhere it already understands.
 
-And change, even good change, feels a little scary at first. A little awkward. Like walking through tall grass where there's no path yet.
+And change, even good change, feels a little scary at first. Like walking through tall grass where there's no path yet.
 
 So the moment it gets uncomfortable, your feet slide back to the old way. And you think, see, I can't change.
 
@@ -138,11 +136,11 @@ Here's what they found. In the first two groups, only about one in three people 
 
 Psychologists call this an if-then plan. When this happens, I'll do that. When I get home from work, I'll put on my shoes and walk around the block. After I pour my morning coffee, I'll read one page.
 
-Now, this was one study, about exercise. An if-then plan isn't magic, and it can't promise you'll reach every goal. But many other studies have found that these plans help people follow through on all kinds of things.
+Now, this was one study, about exercise. It's not magic. But many other studies have found that these plans help people follow through on all kinds of goals.
 
 Why does it work? Because it builds the new path ahead of time. You're not waiting for motivation. You've already told your brain exactly where your feet go next.
 
-Remember the signals from the start? The phone, the couch? An if-then plan uses that same trick. But this time, the signal leads somewhere new.
+Remember the phone and the couch? An if-then plan uses that same trick. But this time, the signal leads somewhere new.
 
 If you only take one thing from this video, take this. Don't just decide what you want. Decide when, and where.
 
@@ -186,7 +184,7 @@ Because you don't need a whole new road next year. Just a few new steps, again a
 
 ---
 
-Final word count: 1,990 spoken words (not counting headings) ≈ 12:04 runtime
+Final word count: 1,942 spoken words (not counting headings) ≈ 11:46 runtime
 
 ## Fact-check list
 
