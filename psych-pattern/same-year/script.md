@@ -42,7 +42,7 @@ And hope is lovely. But the grass doesn't care about hope.
 
 So let's look at why those paths are so hard to leave. And the first reason is the biggest one.
 
-## Chapter 3: Reason 1: Most of your day runs on autopilot
+## Chapter 3: Reason 1: Your day runs on autopilot
 
 Reason number one. A big part of your day isn't really decided. It just happens.
 
@@ -168,7 +168,7 @@ Some years repeat because of things you can't control. Money. Health. Loss. If t
 
 And if you've felt stuck and heavy for a long time, if it's more than a rut, please talk to someone. A doctor, a counselor, or a helpline. Getting help isn't starting over from zero. It's often the first new step.
 
-So why do years repeat? Because most of our day runs on autopilot. Because we change our goals, but not how we see ourselves. And because our brain holds on to what's familiar.
+So why do years repeat? Because a big part of our day runs on autopilot. Because we change our goals, but not how we see ourselves. And because our brain holds on to what's familiar.
 
 But the grass can change. Every path in that field started with one person walking a new way.
 
