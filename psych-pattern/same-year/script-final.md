@@ -70,9 +70,11 @@ You say, I want to run more. But inside, you still think of yourself as someone 
 
 And when the goal and the person don't match, the person usually wins.
 
-There's a lovely little study about this. Before an election, researchers asked people one of two questions. Some were asked, how important is it to you to vote? Others were asked, how important is it to you to be a voter?
+In one study, before an election, researchers asked people one of two questions. Some were asked, how important is it to you to vote? Others were asked, how important is it to you to be a voter?
 
 But the people who were asked about being a voter were more likely to actually show up and vote.
+
+It's only one study, and a later, bigger one didn't find the same thing. But the idea behind it is still worth keeping.
 
 Why? Because "voting" is something you do once. A "voter" is someone you are.
 
@@ -88,7 +90,7 @@ But even when we know this, something pulls us back. And it lives in the part of
 
 Reason number three. Your brain likes what it knows, even when what it knows isn't good for you.
 
-Psychologists have found that people tend to stick with whatever they already have, even when something better is right there. They call it status quo bias. That's just a fancy way of saying: we like things to stay the same.
+Psychologists have found that people tend to stick with whatever they already have, even when something better is right there. They call it status quo bias. We like things to stay the same.
 
 Because to an old part of your brain, familiar means safe. New means unknown. And unknown might be dangerous.
 
@@ -100,7 +102,7 @@ So the moment it gets uncomfortable, your feet slide back to the old way. And yo
 
 But that awkward feeling isn't proof you can't change. It's proof you're finally off the old path.
 
-Here's what I want you to remember. Uncomfortable doesn't mean wrong. Sometimes it just means new.
+Uncomfortable doesn't mean wrong. Sometimes it just means new.
 
 And there's one moment every year when your brain is more ready for new than usual.
 
@@ -184,7 +186,7 @@ Because you don't need a whole new road next year. Just a few new steps, again a
 
 ---
 
-Final word count: 1,942 spoken words (not counting headings) ≈ 11:46 runtime
+Final word count: 1,949 spoken words (not counting headings) ≈ 11:49 runtime
 
 ## Fact-check list
 
@@ -193,7 +195,7 @@ Final word count: 1,942 spoken words (not counting headings) ≈ 11:46 runtime
 | 1 | **Norcross & Vangarelli (1988/89)**, *Journal of Substance Abuse*: New Year's resolvers followed over two years | Chapter 1 | About 77% kept their resolution after one week; about 19% after two years ("three out of four… fewer than one in five"). |
 | 2 | **Wood, Quinn & Kashy (2002)**, *Journal of Personality and Social Psychology*: "Habits in everyday life" | Chapters 1 and 3 | In one study (Study 2), researchers classified about 43% of reported everyday behaviors as habits; habitual behaviors were more often done while thinking about something else. Script: "In one study… about four out of every ten things people did each day were habits." Not presented as a universal figure. |
 | 3 | **Habit cues** (Wood & Neal, 2007, and related work) | Chapter 3 | Cues in the environment trigger habits automatically. General, well-established idea. |
-| 4 | **Bryan, Walton, Rogers & Dweck (2011)**, *PNAS*: "Motivating voter turnout by invoking the self" | Chapter 4 | Being asked about "being a voter" (a noun) led to higher turnout than being asked about "voting" (a verb). |
+| 4 | **Bryan, Walton, Rogers & Dweck (2011)**, *PNAS*: "Motivating voter turnout by invoking the self" | Chapter 4 | In that study, being asked about "being a voter" (a noun) led to higher turnout than being asked about "voting" (a verb). **Not settled:** a later, larger field experiment (Gerber, Huber, Biggers & Hendry, 2016, *PNAS*) did not find the same effect. Script says "In one study…" and "It's only one study, and a later, bigger one didn't find the same thing." |
 | 5 | **Status quo bias**, Samuelson & Zeckhauser (1988) | Chapter 5 | People tend to stick with the current option, even when a better one is available. The "familiar = safe" brain explanation is framed simply, not as a precise claim. |
 | 6 | **Fresh start effect**, Dai, Milkman & Riis (2014), *Management Science* | Chapter 6 | Google searches for "diet", gym visits and goal commitments rose after temporal landmarks: new year, month, week and birthdays. |
 | 7 | **Milne, Orbell & Sheeran (2002)**, *British Journal of Health Psychology*: implementation intentions and exercise | Chapter 7 (open-loop payoff) | An exercise study with a specific intervention: control group 38% and motivation-only group 35% exercised at least once a week; the group that also formed implementation intentions: 91%. Script states it was "one study, about exercise" and that if-then plans are not a guarantee. |

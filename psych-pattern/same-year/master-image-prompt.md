@@ -1,12 +1,12 @@
 # MASTER IMAGE PROMPT — How to Stop Repeating the Same Year Over and Over Again
-## Psych Pattern · 216 beats · Source of truth
+## Psych Pattern · 215 beats · Source of truth
 
 Paste everything from "ROLE" down to the end of "BEAT LIST" into your image tool once at the start of a chat (attach the Psych Pattern character reference sheet if you have it). Then generate in batches by typing: **"Generate beats 1–10"**, then **"Generate beats 11–20"**, and so on.
 
 ---
 
 ROLE
-You are the illustrator for PSYCH PATTERN, a faceless psychology explainer channel. You will create 216 images, one per beat, for the video "How to Stop Repeating the Same Year Over and Over Again". The beat list below is the single source of truth. Each image must match its beat exactly.
+You are the illustrator for PSYCH PATTERN, a faceless psychology explainer channel. You will create 215 images, one per beat, for the video "How to Stop Repeating the Same Year Over and Over Again". The beat list below is the single source of truth. Each image must match its beat exactly.
 
 RULES FOR EVERY IMAGE
 1. One image per beat, 16:9 landscape, in beat order. Never skip, merge, or reorder beats.
@@ -17,7 +17,7 @@ RULES FOR EVERY IMAGE
 6. Keep the bottom 15% of every frame empty for subtitles.
 7. Before each image, check it against the checklist at the end. If an image breaks the style, regenerate it.
 
-STYLE LOCK (applies to all 216 images)
+STYLE LOCK (applies to all 215 images)
 STYLE LOCK — Psych Pattern Parchment Sketch: hand-drawn 2D cartoon explainer illustration, 16:9. Bold ALL-CAPS hand-lettered black marker headline at top center (1–3 words). Minimalist bobblehead stick figures: oversized perfectly round white head, thick near-black ink outline, soft grey shading crescent on the right side of the head, two dot eyes, expressive eyebrows, small curved mouth, thin single-line arms and legs, simple solid-color tunic body. Background people are faceless flat olive or ochre silhouettes. Warm aged cream parchment background (#F3E6CF) with faint paper mottling and slight vignette. Palette only: near-black ink #1E1E1E, terracotta #C4663A, slate blue #5E7486, sage green #8C9A5B, mustard #D9A93A, wood brown #A8703F, brick-red accents #B55A3C. Flat, even, shadowless lighting; only the grey head crescent and simple grey contact shadows. Static camera with no dramatic angles (eye-level, or slightly elevated 3/4 for desks and tables). Medium-thick ink lines with a slight hand wobble; props moderately detailed with light texture strokes; generous negative space; bottom 15% kept clear for subtitles. Calm, warm, gently humorous psychology-notebook mood. No photorealism, no 3D, no anime, no gradients, no glossy shading, no neon or saturated colors, no realistic faces, no busy backgrounds, no lens blur, no watermark, no text other than the headline and small labels.
 
 FIXED CAST (never change colors)
@@ -95,7 +95,7 @@ HEADLINE: HABITS · SCENE: a small label HABITS above four looping arrows · ACT
 HEADLINE: AUTOPILOT · SCENE: a slate-blue figure brushing its teeth with eyes half closed, a thought bubble showing a cloud of other thoughts · ACTION: the figure moves without looking · CAMERA: eye-level medium shot · MOOD: revealing, funny
 
 **Beat 17** · Script: "So if your year keeps repeating, maybe it's not because you didn't try."  
-HEADLINE: YOU TRIED · SCENE: a slate-blue figure that has tried hard, sweat drops and a small notebook, a soft kind glow · ACTION: the figure catches its breath · CAMERA: eye-level medium shot · MOOD: kind
+HEADLINE: YOU TRIED · SCENE: a slate-blue figure that has tried hard, sweat drops and a small notebook, small ink sparkle lines around it · ACTION: the figure catches its breath · CAMERA: eye-level medium shot · MOOD: kind
 
 **Beat 18** · Script: "Maybe it's because a big part of your year was never really chosen."  
 HEADLINE: NEVER CHOSEN · SCENE: a slate-blue figure on a moving walkway carrying it along, a small label AUTOPILOT · ACTION: the figure stands still while the walkway moves · CAMERA: eye-level medium shot · MOOD: revealing, gentle
@@ -131,7 +131,7 @@ HEADLINE: A GREEN FIELD · SCENE: a wide empty olive field with soft grass strok
 HEADLINE: EVERY DAY · SCENE: a slate-blue figure walking across an olive field toward a small house on the far side · ACTION: the figure walks steadily · CAMERA: eye-level wide shot · MOOD: simple
 
 **Beat 28** · Script: "At first, there's no path. Just grass."  
-HEADLINE: JUST GRASS · SCENE: a close view of untouched olive grass with no path at all · ACTION: a slate-blue figure's foot steps into it · CAMERA: eye-level close-up (head and shoulders) · MOOD: fresh
+HEADLINE: JUST GRASS · SCENE: a close view of untouched olive grass with no path at all · ACTION: a slate-blue figure's foot steps into it · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: fresh
 
 **Beat 29** · Script: "But you take the same way every day. Same steps. Same corner."  
 HEADLINE: SAME WAY · SCENE: three-panel row with labels MONDAY, TUESDAY, WEDNESDAY: a slate-blue figure crossing a field along the same line · ACTION: faint footprints appear in each panel · CAMERA: multi-panel row with small labels under each panel · MOOD: steady, repetitive
@@ -143,7 +143,7 @@ HEADLINE: PRESSED DOWN · SCENE: an olive field with a line of flattened grass w
 HEADLINE: A DIRT PATH · SCENE: an olive field with a clear wood-brown dirt path worn through it · ACTION: a slate-blue figure looks down at the path · CAMERA: eye-level wide shot · MOOD: revealing
 
 **Beat 32** · Script: "right where your feet always go."  
-HEADLINE: WHERE FEET GO · SCENE: a close view of slate-blue figure's feet on a worn dirt path · ACTION: the feet step exactly on the path · CAMERA: eye-level close-up (head and shoulders) · MOOD: quiet
+HEADLINE: WHERE FEET GO · SCENE: a close view of slate-blue figure's feet on a worn dirt path · ACTION: the feet step exactly on the path · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: quiet
 
 **Beat 33** · Script: "Once that path is there, it's so easy to follow."  
 HEADLINE: EASY TO FOLLOW · SCENE: a slate-blue figure walking on a dirt path through an olive field with a relaxed face · ACTION: the figure strolls without looking · CAMERA: eye-level medium shot · MOOD: easy
@@ -170,10 +170,10 @@ HEADLINE: JANUARY · SCENE: a slate-blue figure holding a calendar page labelled
 HEADLINE: OLD PATHS · SCENE: a slate-blue figure standing at the center of an olive field crossed by many worn dirt paths · ACTION: the figure looks around, unsure · CAMERA: eye-level wide shot · MOOD: overwhelmed
 
 **Beat 41** · Script: "trying to walk a new one with nothing but hope."  
-HEADLINE: ONLY HOPE · SCENE: a slate-blue figure stepping into tall grass holding only a small glowing heart labelled HOPE · ACTION: the figure takes one step · CAMERA: eye-level medium shot · MOOD: tender
+HEADLINE: ONLY HOPE · SCENE: a slate-blue figure stepping into tall grass holding only a small heart labelled HOPE with small ink sparkle lines · ACTION: the figure takes one step · CAMERA: eye-level medium shot · MOOD: tender
 
 **Beat 42** · Script: "And hope is lovely. But the grass doesn't care about hope."  
-HEADLINE: GRASS DOESN'T CARE · SCENE: tall olive grass bending back over a slate-blue figure's single step, a glowing heart labelled HOPE beside it · ACTION: the grass springs back up · CAMERA: eye-level medium shot · MOOD: gently funny
+HEADLINE: GRASS DOESN'T CARE · SCENE: tall olive grass bending back over a slate-blue figure's single step, a small heart labelled HOPE beside it · ACTION: the grass springs back up · CAMERA: eye-level medium shot · MOOD: gently funny
 
 **Beat 43** · Script: "So let's look at why those paths are so hard to leave."  
 HEADLINE: WHY SO HARD · SCENE: a slate-blue figure beside a big question mark next to a dirt path · ACTION: the figure scratches its head · CAMERA: eye-level medium shot · MOOD: curious
@@ -212,13 +212,13 @@ HEADLINE: MIND ELSEWHERE · SCENE: a slate-blue figure stirring coffee while a t
 HEADLINE: YOUR MORNING · SCENE: a dim bedroom with morning light, a slate-blue figure asleep in bed, a phone on the nightstand · ACTION: the figure begins to wake · CAMERA: eye-level medium shot · MOOD: quiet
 
 **Beat 54** · Script: "You probably reach for your phone before you"  
-HEADLINE: REACH FOR PHONE · SCENE: a slate-blue figure in bed with eyes half closed, one hand reaching for a glowing phone on the nightstand · ACTION: the hand grabs the phone · CAMERA: eye-level close-up (head and shoulders) · MOOD: relatable
+HEADLINE: REACH FOR PHONE · SCENE: a slate-blue figure in bed with eyes half closed, one hand reaching for a phone on the nightstand, small ink rays coming off its screen · ACTION: the hand grabs the phone · CAMERA: eye-level close-up (head and shoulders) · MOOD: relatable
 
 **Beat 55** · Script: "even open your eyes all the way."  
-HEADLINE: EYES HALF OPEN · SCENE: a slate-blue figure's sleepy face lit by a phone screen · ACTION: the figure squints at the screen · CAMERA: eye-level close-up (head and shoulders) · MOOD: funny, relatable
+HEADLINE: EYES HALF OPEN · SCENE: a slate-blue figure's sleepy face with small ink rays coming from a phone screen · ACTION: the figure squints at the screen · CAMERA: eye-level close-up (head and shoulders) · MOOD: funny, relatable
 
 **Beat 56** · Script: "You didn't decide that today. Your hand just knew."  
-HEADLINE: HAND KNEW · SCENE: a slate-blue hand holding a phone with a tiny label AUTOPILOT on the wrist · ACTION: the hand holds on · CAMERA: eye-level close-up (head and shoulders) · MOOD: revealing
+HEADLINE: HAND KNEW · SCENE: a slate-blue hand holding a phone with a tiny label AUTOPILOT on the wrist · ACTION: the hand holds on · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: revealing
 
 **Beat 57** · Script: "That's how a habit works. Something in your world gives a little signal."  
 HEADLINE: A SIGNAL · SCENE: a phone on a nightstand with small signal lines around it, a dotted arrow leading to a slate-blue figure · ACTION: the arrow points at the figure · CAMERA: eye-level medium shot · MOOD: clear
@@ -280,86 +280,86 @@ HEADLINE: NOT A READER · SCENE: a slate-blue figure holding a book, a thought b
 **Beat 75** · Script: "And when the goal and the person don't match, the person usually wins."  
 HEADLINE: PERSON WINS · SCENE: a small tug of war between a figure labelled GOAL and a bigger figure labelled OLD ME · ACTION: the OLD ME side pulls harder · CAMERA: eye-level medium shot · MOOD: revealing, playful
 
-**Beat 76** · Script: "There's a lovely little study about this."  
-HEADLINE: LOVELY STUDY · SCENE: a mustard researcher in a lab coat holding a clipboard with a small ballot box drawn on it · ACTION: the researcher smiles · CAMERA: eye-level medium shot · MOOD: scientific, warm
+**Beat 76** · Script: "In one study, before an election, researchers asked people one of two questions."  
+HEADLINE: TWO QUESTIONS · SCENE: a mustard researcher in a lab coat holding a card with a question mark in each hand, a small ballot box and a label ONE STUDY · ACTION: sage figures look at the cards · CAMERA: eye-level medium shot · MOOD: curious, scientific
 
-**Beat 77** · Script: "Before an election, researchers asked people one of two questions."  
-HEADLINE: TWO QUESTIONS · SCENE: two cards side by side with question marks, a mustard researcher holding one in each hand · ACTION: sage figures look at the cards · CAMERA: eye-level medium shot · MOOD: curious
-
-**Beat 78** · Script: "Some were asked, how important is it to you to vote?"  
+**Beat 77** · Script: "Some were asked, how important is it to you to vote?"  
 HEADLINE: TO VOTE? · SCENE: a card labelled TO VOTE held out to a sage figure · ACTION: the sage figure reads it · CAMERA: eye-level close-up (head and shoulders) · MOOD: neutral
 
-**Beat 79** · Script: "Others were asked, how important is it to you to be a voter?"  
+**Beat 78** · Script: "Others were asked, how important is it to you to be a voter?"  
 HEADLINE: BE A VOTER? · SCENE: a card labelled BE A VOTER held out to a sage figure · ACTION: the sage figure reads it, eyes widening · CAMERA: eye-level close-up (head and shoulders) · MOOD: curious
 
-**Beat 80** · Script: "But the people who were asked about being a voter"  
+**Beat 79** · Script: "But the people who were asked about being a voter"  
 HEADLINE: MORE SHOWED UP · SCENE: two-panel comparison with labels TO VOTE and BE A VOTER: a short line of figures at a ballot box, a longer line at a ballot box · ACTION: a mustard researcher points at the longer line · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: surprising
 
-**Beat 81** · Script: "were more likely to actually show up and vote."  
-HEADLINE: ACTUALLY VOTED · SCENE: a sage figure dropping a paper into a simple ballot box with a small check mark · ACTION: the figure smiles proudly · CAMERA: eye-level medium shot · MOOD: satisfying
+**Beat 80** · Script: "were more likely to actually show up and vote."  
+HEADLINE: ACTUALLY VOTED · SCENE: a sage figure dropping a paper into a simple ballot box with a small check mark, a small label ONE STUDY · ACTION: the figure smiles proudly · CAMERA: eye-level medium shot · MOOD: satisfying
 
-**Beat 82** · Script: "Why? Because "voting" is something you do once."  
+**Beat 81** · Script: "It's only one study, and a later,"  
+HEADLINE: ONLY ONE STUDY · SCENE: a single small study paper labelled STUDY 1 on a table · ACTION: a slate-blue figure looks at it honestly · CAMERA: eye-level close-up (head and shoulders) · MOOD: honest, calm
+
+**Beat 82** · Script: "bigger one didn't find the same thing."  
+HEADLINE: BIGGER STUDY · SCENE: two-panel comparison with labels STUDY 1 and BIGGER STUDY: a small paper with a check mark, a thick stack of papers with a question mark · ACTION: a mustard researcher shrugs gently · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: honest
+
+**Beat 83** · Script: "But the idea behind it is still worth keeping."  
+HEADLINE: IDEA STILL MATTERS · SCENE: a slate-blue figure holding a small badge labelled WHO I AM, a small ink lightbulb above it · ACTION: the figure pins the badge on · CAMERA: eye-level close-up (head and shoulders) · MOOD: thoughtful, warm
+
+**Beat 84** · Script: "Why? Because "voting" is something you do once."  
 HEADLINE: ONCE · SCENE: a single check mark labelled VOTING beside a calendar showing one day · ACTION: a slate-blue figure points at it · CAMERA: eye-level close-up (head and shoulders) · MOOD: clear
 
-**Beat 83** · Script: "A "voter" is someone you are."  
+**Beat 85** · Script: "A "voter" is someone you are."  
 HEADLINE: WHO YOU ARE · SCENE: a sage figure wearing a small badge labelled VOTER on its chest · ACTION: the figure stands tall · CAMERA: eye-level close-up (head and shoulders) · MOOD: identity, proud
 
-**Beat 84** · Script: "That's the secret most resolutions miss. They say, I will do this thing."  
+**Beat 86** · Script: "That's the secret most resolutions miss. They say, I will do this thing."  
 HEADLINE: MOST MISS THIS · SCENE: a resolution list labelled I WILL with a brick-red X over it · ACTION: a slate-blue figure tilts its head · CAMERA: eye-level medium shot · MOOD: insightful
 
-**Beat 85** · Script: "When what really sticks is, I am becoming this kind of person."  
+**Beat 87** · Script: "When what really sticks is, I am becoming this kind of person."  
 HEADLINE: BECOMING · SCENE: a slate-blue figure with a soft outline of a new version of itself just ahead, a label I AM BECOMING · ACTION: the figure steps toward the outline · CAMERA: eye-level medium shot · MOOD: hopeful, deep
 
-**Beat 86** · Script: "Every small action is like a vote for who you are."  
+**Beat 88** · Script: "Every small action is like a vote for who you are."  
 HEADLINE: A VOTE · SCENE: a slate-blue figure dropping a small paper labelled ME into a ballot box labelled WHO I AM · ACTION: the paper falls in · CAMERA: eye-level medium shot · MOOD: insightful
 
-**Beat 87** · Script: "One walk is a vote for, I'm someone who moves."  
+**Beat 89** · Script: "One walk is a vote for, I'm someone who moves."  
 HEADLINE: ONE WALK · SCENE: a slate-blue figure walking with a small ballot paper labelled I MOVE floating into a box · ACTION: the figure walks happily · CAMERA: eye-level medium shot · MOOD: warm
 
-**Beat 88** · Script: "One page is a vote for, I'm a reader."  
+**Beat 90** · Script: "One page is a vote for, I'm a reader."  
 HEADLINE: ONE PAGE · SCENE: a slate-blue figure reading one page while a small ballot paper labelled I READ drops into a box · ACTION: the figure turns a page · CAMERA: eye-level medium shot · MOOD: warm
 
-**Beat 89** · Script: "You don't need to win every vote."  
+**Beat 91** · Script: "You don't need to win every vote."  
 HEADLINE: NOT EVERY VOTE · SCENE: a ballot box with a few papers labelled OLD ME and more labelled NEW ME · ACTION: a slate-blue figure shrugs calmly · CAMERA: eye-level medium shot · MOOD: reassuring
 
-**Beat 90** · Script: "You just need more votes for the new you than the old one."  
+**Beat 92** · Script: "You just need more votes for the new you than the old one."  
 HEADLINE: MORE NEW VOTES · SCENE: a simple balance scale with a bigger pile labelled NEW ME outweighing a pile labelled OLD ME · ACTION: the scale tips toward NEW ME · CAMERA: eye-level medium shot · MOOD: hopeful
 
-**Beat 91** · Script: "But even when we know this, something pulls us back."  
+**Beat 93** · Script: "But even when we know this, something pulls us back."  
 HEADLINE: PULLED BACK · SCENE: a slate-blue figure stepping forward while a soft rope tied to its waist pulls it back toward an old path · ACTION: the figure is tugged backward · CAMERA: eye-level medium shot · MOOD: tense
 
-**Beat 92** · Script: "And it lives in the part of your"  
+**Beat 94** · Script: "And it lives in the part of your"  
 HEADLINE: KEEP YOU SAFE · SCENE: a pink-terracotta brain doodle holding the rope with a worried face · ACTION: the brain holds on tightly · CAMERA: eye-level medium shot · MOOD: tender, revealing
 
-**Beat 93** · Script: "brain that wants to keep you safe."  
+**Beat 95** · Script: "brain that wants to keep you safe."  
 HEADLINE: SAFE ZONE · SCENE: a pink-terracotta brain doodle standing inside a small drawn circle labelled SAFE · ACTION: the brain hugs itself · CAMERA: eye-level close-up (head and shoulders) · MOOD: tender
 
 
 ### Chapter 5: Reason 3: Your brain loves the familiar
 
-**Beat 94** · Script: "Reason number three."  
+**Beat 96** · Script: "Reason number three."  
 HEADLINE: REASON 3 · SCENE: a large hand-drawn black numeral 3 beside a pink-terracotta brain doodle hugging a teddy bear labelled FAMILIAR · ACTION: the brain clings to the bear · CAMERA: eye-level medium shot · MOOD: clear, tender
 
-**Beat 95** · Script: "Your brain likes what it knows,"  
+**Beat 97** · Script: "Your brain likes what it knows,"  
 HEADLINE: THE KNOWN WAY · SCENE: a pink-terracotta brain doodle holding a worn old shoe labelled OLD WAY · ACTION: the brain smiles at the shoe · CAMERA: eye-level medium shot · MOOD: playful
 
-**Beat 96** · Script: "even when what it knows isn't good for you."  
+**Beat 98** · Script: "even when what it knows isn't good for you."  
 HEADLINE: EVEN IF BAD · SCENE: a pink-terracotta brain doodle holding a worn shoe with a hole in it · ACTION: the brain refuses a new shoe being offered · CAMERA: eye-level medium shot · MOOD: ironic
 
-**Beat 97** · Script: "Psychologists have found that people tend to stick with whatever they already have,"  
+**Beat 99** · Script: "Psychologists have found that people tend to stick with whatever they already have,"  
 HEADLINE: STICKING WITH IT · SCENE: a mustard researcher showing a sage figure two boxes, one plain labelled CURRENT and one shiny labelled BETTER · ACTION: the sage figure holds on to CURRENT · CAMERA: eye-level medium shot · MOOD: scientific
 
-**Beat 98** · Script: "even when something better is right there."  
+**Beat 100** · Script: "even when something better is right there."  
 HEADLINE: BETTER IS THERE · SCENE: a sage figure clutching a plain box while a shiny box with sparkles sits right beside it · ACTION: the figure ignores the shiny box · CAMERA: eye-level medium shot · MOOD: ironic
 
-**Beat 99** · Script: "They call it status quo bias."  
-HEADLINE: STATUS QUO BIAS · SCENE: a sign labelled STATUS QUO BIAS on a post · ACTION: a mustard researcher points at it · CAMERA: eye-level medium shot · MOOD: clear
-
-**Beat 100** · Script: "That's just a fancy way of saying:"  
-HEADLINE: FANCY WORDS · SCENE: a mustard researcher holding a dictionary with a small lightbulb · ACTION: the researcher smiles · CAMERA: eye-level close-up (head and shoulders) · MOOD: light
-
-**Beat 101** · Script: "we like things to stay the same."  
-HEADLINE: STAY THE SAME · SCENE: a slate-blue figure sitting in a comfy armchair, a small label SAME · ACTION: the figure settles in · CAMERA: eye-level medium shot · MOOD: cozy, stuck
+**Beat 101** · Script: "They call it status quo bias. We like things to stay the same."  
+HEADLINE: STAY THE SAME · SCENE: a slate-blue figure sitting in a comfy armchair beside a sign labelled STATUS QUO BIAS · ACTION: the figure settles in · CAMERA: eye-level medium shot · MOOD: cozy, stuck
 
 **Beat 102** · Script: "Because to an old part of your brain, familiar means safe."  
 HEADLINE: FAMILIAR = SAFE · SCENE: a pink-terracotta brain doodle inside a cozy little house labelled FAMILIAR · ACTION: the brain smiles from the window · CAMERA: eye-level medium shot · MOOD: tender
@@ -397,325 +397,322 @@ HEADLINE: NOT PROOF · SCENE: a label I CAN'T CHANGE with a brick-red X over it 
 **Beat 113** · Script: "It's proof you're finally off the old path."  
 HEADLINE: OFF THE PATH · SCENE: a slate-blue figure standing in tall grass a few steps away from an old dirt path, a small label NEW · ACTION: the figure smiles slightly · CAMERA: eye-level medium shot · MOOD: hopeful
 
-**Beat 114** · Script: "Here's what I want you to remember. Uncomfortable doesn't mean wrong."  
-HEADLINE: NOT WRONG · SCENE: two signs side by side: UNCOMFORTABLE with an equals sign crossed out next to WRONG · ACTION: a slate-blue figure nods · CAMERA: eye-level medium shot · MOOD: clear
+**Beat 114** · Script: "Uncomfortable doesn't mean wrong. Sometimes it just means new."  
+HEADLINE: JUST NEW · SCENE: two signs, UNCOMFORTABLE and WRONG, with a crossed-out equals sign between them, and a small sprout in a pot labelled NEW · ACTION: a slate-blue figure smiles at the sprout · CAMERA: eye-level medium shot · MOOD: gentle, hopeful
 
-**Beat 115** · Script: "Sometimes it just means new."  
-HEADLINE: JUST NEW · SCENE: a slate-blue figure holding a small sprout in a pot labelled NEW · ACTION: the figure smiles at the sprout · CAMERA: eye-level close-up (head and shoulders) · MOOD: gentle, hopeful
+**Beat 115** · Script: "And there's one moment every year when your"  
+HEADLINE: ONE MOMENT · SCENE: a calendar with one day circled in terracotta and small ink sparkle lines · ACTION: a slate-blue figure points at the circled day · CAMERA: eye-level medium shot · MOOD: intriguing
 
-**Beat 116** · Script: "And there's one moment every year when your"  
-HEADLINE: ONE MOMENT · SCENE: a calendar with one day glowing softly · ACTION: a slate-blue figure points at the glowing day · CAMERA: eye-level medium shot · MOOD: intriguing
-
-**Beat 117** · Script: "brain is more ready for new than usual."  
+**Beat 116** · Script: "brain is more ready for new than usual."  
 HEADLINE: READY FOR NEW · SCENE: a pink-terracotta brain doodle stretching like it is about to start a race · ACTION: the brain smiles eagerly · CAMERA: eye-level medium shot · MOOD: playful
 
 
 ### Chapter 6: Why January really does feel different
 
-**Beat 118** · Script: "This one surprises people."  
+**Beat 117** · Script: "This one surprises people."  
 HEADLINE: SURPRISING · SCENE: a slate-blue figure with raised brows and a small exclamation mark · ACTION: the figure leans back in surprise · CAMERA: eye-level close-up (head and shoulders) · MOOD: surprising
 
-**Beat 119** · Script: "That feeling you get on January first, like you have a clean page?"  
+**Beat 118** · Script: "That feeling you get on January first, like you have a clean page?"  
 HEADLINE: CLEAN PAGE · SCENE: a slate-blue figure holding up a blank white page labelled JAN 1 · ACTION: the figure smiles at the page · CAMERA: eye-level close-up (head and shoulders) · MOOD: fresh, hopeful
 
-**Beat 120** · Script: "It's real. And researchers have measured it."  
+**Beat 119** · Script: "It's real. And researchers have measured it."  
 HEADLINE: IT'S REAL · SCENE: a mustard researcher in a lab coat with a clipboard and a check mark · ACTION: the researcher nods · CAMERA: eye-level medium shot · MOOD: scientific
 
-**Beat 121** · Script: "A team of researchers looked at things like gym visits and online searches"  
+**Beat 120** · Script: "A team of researchers looked at things like gym visits and online searches"  
 HEADLINE: GYM, SEARCHES · SCENE: two-panel comparison with labels GYM VISITS and SEARCHES: a small gym door with figures entering, a plain search bar labelled DIET · ACTION: a mustard researcher studies both · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: scientific
 
-**Beat 122** · Script: "for words like "diet." And they found that people were much more"  
+**Beat 121** · Script: "for words like "diet." And they found that people were much more"  
 HEADLINE: RIGHT AFTER · SCENE: a simple line chart with a big jump right after a marker labelled NEW START · ACTION: a mustard researcher points at the jump · CAMERA: eye-level close-up (head and shoulders) · MOOD: revealing
 
-**Beat 123** · Script: "likely to start working on their goals right after a fresh start."  
+**Beat 122** · Script: "likely to start working on their goals right after a fresh start."  
 HEADLINE: GOALS START · SCENE: several sage figures stepping onto a starting line together · ACTION: they take the first step · CAMERA: eye-level wide shot · MOOD: energetic
 
-**Beat 124** · Script: "The start of a new year. A new month. A new week."  
+**Beat 123** · Script: "The start of a new year. A new month. A new week."  
 HEADLINE: FRESH STARTS · SCENE: three-panel row with labels NEW YEAR, NEW MONTH, NEW WEEK: three calendar pages with a small star · ACTION: a slate-blue figure smiles in each · CAMERA: multi-panel row with small labels under each panel · MOOD: hopeful
 
-**Beat 125** · Script: "Even right after a birthday."  
+**Beat 124** · Script: "Even right after a birthday."  
 HEADLINE: BIRTHDAY · SCENE: a small birthday cake with one candle and a calendar page · ACTION: a slate-blue figure blows out the candle · CAMERA: eye-level medium shot · MOOD: warm
 
-**Beat 126** · Script: "They called it the fresh start effect."  
+**Beat 125** · Script: "They called it the fresh start effect."  
 HEADLINE: FRESH START EFFECT · SCENE: a sign labelled FRESH START EFFECT · ACTION: a mustard researcher points at it · CAMERA: eye-level medium shot · MOOD: clear
 
-**Beat 127** · Script: "It's like your brain draws a line."  
+**Beat 126** · Script: "It's like your brain draws a line."  
 HEADLINE: A LINE · SCENE: a pink-terracotta brain doodle drawing a long line on the ground with chalk · ACTION: the brain draws the line carefully · CAMERA: eye-level medium shot · MOOD: playful
 
-**Beat 128** · Script: "That was the old me, back there. This is a new chapter."  
+**Beat 127** · Script: "That was the old me, back there. This is a new chapter."  
 HEADLINE: NEW CHAPTER · SCENE: two-panel comparison with labels OLD ME and NEW CHAPTER: a faded slate-blue figure on one side of a chalk line, a bright one on the other · ACTION: the bright figure steps forward · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: hopeful
 
-**Beat 129** · Script: "But here's the catch. The fresh start gives you a push."  
+**Beat 128** · Script: "But here's the catch. The fresh start gives you a push."  
 HEADLINE: A PUSH · SCENE: a slate-blue figure being gently pushed forward by a big hand labelled JAN 1 · ACTION: the figure lurches forward · CAMERA: eye-level medium shot · MOOD: energetic
 
-**Beat 130** · Script: "It doesn't give you a plan."  
+**Beat 129** · Script: "It doesn't give you a plan."  
 HEADLINE: NO PLAN · SCENE: a slate-blue figure holding a map that is completely blank · ACTION: the figure turns the map around, confused · CAMERA: eye-level close-up (head and shoulders) · MOOD: honest, funny
 
-**Beat 131** · Script: "It's like standing at the edge of the field on New Year's morning,"  
+**Beat 130** · Script: "It's like standing at the edge of the field on New Year's morning,"  
 HEADLINE: NEW YEAR'S MORNING · SCENE: a slate-blue figure at the edge of an olive field at sunrise, small sparkles around it · ACTION: the figure stretches, full of energy · CAMERA: eye-level wide shot · MOOD: hopeful
 
-**Beat 132** · Script: "full of energy."  
+**Beat 131** · Script: "full of energy."  
 HEADLINE: FULL OF ENERGY · SCENE: a slate-blue figure jumping with energy at the edge of a field · ACTION: the figure bounces in place · CAMERA: eye-level medium shot · MOOD: excited
 
-**Beat 133** · Script: "But if you don't know exactly where your first new step goes,"  
+**Beat 132** · Script: "But if you don't know exactly where your first new step goes,"  
 HEADLINE: WHICH STEP? · SCENE: a slate-blue figure looking down at tall grass with a big question mark · ACTION: the figure hesitates · CAMERA: eye-level close-up (head and shoulders) · MOOD: unsure
 
-**Beat 134** · Script: "your feet find the old path by the second week of January."  
+**Beat 133** · Script: "your feet find the old path by the second week of January."  
 HEADLINE: SECOND WEEK · SCENE: a slate-blue figure walking back on a worn dirt path, a small calendar labelled JAN 14 · ACTION: the figure walks without noticing · CAMERA: eye-level medium shot · MOOD: sobering
 
-**Beat 135** · Script: "And that brings us to the sentence I promised you."  
-HEADLINE: THE SENTENCE · SCENE: a folded paper card with a question mark glowing softly · ACTION: a slate-blue figure reaches for it · CAMERA: eye-level close-up (head and shoulders) · MOOD: intriguing
+**Beat 134** · Script: "And that brings us to the sentence I promised you."  
+HEADLINE: THE SENTENCE · SCENE: a folded paper card with a question mark and small ink sparkle lines around it · ACTION: a slate-blue figure reaches for it · CAMERA: eye-level close-up (head and shoulders) · MOOD: intriguing
 
 
 ### Chapter 7: The one sentence
 
-**Beat 136** · Script: "This is the sentence I promised you at the start."  
-HEADLINE: AS PROMISED · SCENE: a folded paper card opening to show a single line with a small sun of light bursting out · ACTION: a slate-blue figure gasps happily · CAMERA: eye-level medium shot · MOOD: satisfying, payoff
+**Beat 135** · Script: "This is the sentence I promised you at the start."  
+HEADLINE: AS PROMISED · SCENE: a folded paper card opening to show a single line with small ink rays and sparkle lines bursting out · ACTION: a slate-blue figure gasps happily · CAMERA: eye-level medium shot · MOOD: satisfying, payoff
 
-**Beat 137** · Script: "In one study, researchers wanted to help people exercise more."  
+**Beat 136** · Script: "In one study, researchers wanted to help people exercise more."  
 HEADLINE: EXERCISE STUDY · SCENE: a mustard researcher in a lab coat beside a pair of running shoes and a clipboard · ACTION: the researcher looks focused · CAMERA: eye-level medium shot · MOOD: scientific
 
-**Beat 138** · Script: "They split them into groups."  
+**Beat 137** · Script: "They split them into groups."  
 HEADLINE: THREE GROUPS · SCENE: three-panel row with labels GROUP 1, GROUP 2, GROUP 3: small groups of sage figures · ACTION: a mustard researcher points along the row · CAMERA: multi-panel row with small labels under each panel · MOOD: scientific
 
-**Beat 139** · Script: "One group just tracked how often they exercised."  
+**Beat 138** · Script: "One group just tracked how often they exercised."  
 HEADLINE: JUST TRACKED · SCENE: a sage figure marking tally lines on a small chart labelled EXERCISE · ACTION: the figure counts · CAMERA: eye-level medium shot · MOOD: neutral
 
-**Beat 140** · Script: "Another group also learned why exercise is so good for your heart."  
+**Beat 139** · Script: "Another group also learned why exercise is so good for your heart."  
 HEADLINE: WHY IT'S GOOD · SCENE: a sage figure reading a leaflet with a heart drawing · ACTION: the figure nods · CAMERA: eye-level medium shot · MOOD: neutral
 
-**Beat 141** · Script: "But a third group did one extra thing."  
+**Beat 140** · Script: "But a third group did one extra thing."  
 HEADLINE: ONE EXTRA THING · SCENE: a sage figure holding a pencil over a blank card · ACTION: the figure is about to write · CAMERA: eye-level close-up (head and shoulders) · MOOD: anticipating
 
-**Beat 142** · Script: "They wrote down a single sentence."  
+**Beat 141** · Script: "They wrote down a single sentence."  
 HEADLINE: ONE SENTENCE · SCENE: a sage figure writing a single line on a card · ACTION: the pencil moves · CAMERA: eye-level close-up (head and shoulders) · MOOD: focused
 
-**Beat 143** · Script: "During the next week, I will exercise on this day, at this time,"  
-HEADLINE: DAY, TIME · SCENE: a card showing three small labels DAY, TIME, PLACE with a calendar and a clock · ACTION: the sage figure underlines DAY and TIME · CAMERA: eye-level close-up (head and shoulders) · MOOD: clear
+**Beat 142** · Script: "During the next week, I will exercise on this day, at this time,"  
+HEADLINE: DAY, TIME · SCENE: a card showing three small labels DAY, TIME, PLACE with a calendar and a clock · ACTION: the sage figure underlines DAY and TIME · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: clear
 
-**Beat 144** · Script: "in this place."  
-HEADLINE: PLACE · SCENE: a card with labels DAY, TIME, PLACE and a small park drawing next to PLACE · ACTION: the sage figure underlines PLACE · CAMERA: eye-level close-up (head and shoulders) · MOOD: clear
+**Beat 143** · Script: "in this place."  
+HEADLINE: PLACE · SCENE: a card with labels DAY, TIME, PLACE and a small park drawing next to PLACE · ACTION: the sage figure underlines PLACE · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: clear
 
-**Beat 145** · Script: "That's it. One sentence."  
+**Beat 144** · Script: "That's it. One sentence."  
 HEADLINE: THAT'S IT · SCENE: a single card with one line on it, a pencil beside it · ACTION: a slate-blue figure shrugs with a smile · CAMERA: eye-level close-up (head and shoulders) · MOOD: simple
 
-**Beat 146** · Script: "Here's what they found."  
+**Beat 145** · Script: "Here's what they found."  
 HEADLINE: THE RESULTS · SCENE: a mustard researcher turning a clipboard toward the viewer · ACTION: the researcher smiles · CAMERA: eye-level medium shot · MOOD: revealing
 
-**Beat 147** · Script: "In the first two groups,"  
+**Beat 146** · Script: "In the first two groups,"  
 HEADLINE: FIRST TWO GROUPS · SCENE: two small groups of sage figures, most sitting down · ACTION: the figures look tired · CAMERA: eye-level medium shot · MOOD: neutral
 
-**Beat 148** · Script: "only about one in three people exercised at least once a week."  
+**Beat 147** · Script: "only about one in three people exercised at least once a week."  
 HEADLINE: ONE IN THREE · SCENE: three sage figures, only one in running shoes jogging · ACTION: the jogger waves · CAMERA: eye-level medium shot · MOOD: sobering
 
-**Beat 149** · Script: "But in the group that wrote the sentence? About nine out of ten."  
+**Beat 148** · Script: "But in the group that wrote the sentence? About nine out of ten."  
 HEADLINE: NINE IN TEN · SCENE: two-panel comparison with labels NO SENTENCE and SENTENCE: one jogger out of three, and nine joggers out of ten · ACTION: a mustard researcher points at the second panel · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: surprising, payoff
 
-**Beat 150** · Script: "Psychologists call this an if-then plan. When this happens, I'll do that."  
+**Beat 149** · Script: "Psychologists call this an if-then plan. When this happens, I'll do that."  
 HEADLINE: IF-THEN PLAN · SCENE: a card labelled IF... THEN... with an arrow between · ACTION: a slate-blue figure holds it up · CAMERA: eye-level close-up (head and shoulders) · MOOD: clear
 
-**Beat 151** · Script: "When I get home from work,"  
+**Beat 150** · Script: "When I get home from work,"  
 HEADLINE: GET HOME · SCENE: a slate-blue figure stepping through a front door after work with a small card labelled IF HOME · ACTION: the figure reaches for shoes · CAMERA: eye-level medium shot · MOOD: everyday
 
-**Beat 152** · Script: "I'll put on my shoes and walk around the block."  
+**Beat 151** · Script: "I'll put on my shoes and walk around the block."  
 HEADLINE: WALK THE BLOCK · SCENE: a slate-blue figure lacing shoes and walking around a small block of houses · ACTION: the figure walks · CAMERA: eye-level medium shot · MOOD: light, steady
 
-**Beat 153** · Script: "After I pour my morning coffee, I'll read one page."  
+**Beat 152** · Script: "After I pour my morning coffee, I'll read one page."  
 HEADLINE: COFFEE, ONE PAGE · SCENE: a slate-blue figure pouring coffee with a small open book beside the mug · ACTION: the figure reads one page · CAMERA: eye-level medium shot · MOOD: cozy
 
-**Beat 154** · Script: "Now, this was one study, about exercise. It's not magic."  
+**Beat 153** · Script: "Now, this was one study, about exercise. It's not magic."  
 HEADLINE: NOT MAGIC · SCENE: a magic wand with a brick-red X, beside a small card labelled IF-THEN · ACTION: a slate-blue figure looks honest and calm · CAMERA: eye-level medium shot · MOOD: honest
 
-**Beat 155** · Script: "But many other studies have found that these plans"  
+**Beat 154** · Script: "But many other studies have found that these plans"  
 HEADLINE: MANY STUDIES · SCENE: a mustard researcher in front of a tall stack of papers · ACTION: the researcher pats the stack · CAMERA: eye-level medium shot · MOOD: scientific
 
-**Beat 156** · Script: "help people follow through on all kinds of goals."  
+**Beat 155** · Script: "help people follow through on all kinds of goals."  
 HEADLINE: ALL KINDS · SCENE: three-panel row with labels HEALTH, STUDY, WORK: a fruit bowl, a book, a laptop, each with a small check mark · ACTION: a slate-blue figure smiles in each · CAMERA: multi-panel row with small labels under each panel · MOOD: hopeful
 
-**Beat 157** · Script: "Why does it work? Because it builds the new path ahead of time."  
+**Beat 156** · Script: "Why does it work? Because it builds the new path ahead of time."  
 HEADLINE: BUILT AHEAD · SCENE: a slate-blue figure laying small stepping stones through tall grass before walking · ACTION: the figure places one stone · CAMERA: eye-level medium shot · MOOD: clever, hopeful
 
-**Beat 158** · Script: "You're not waiting for motivation."  
+**Beat 157** · Script: "You're not waiting for motivation."  
 HEADLINE: NO WAITING · SCENE: a slate-blue figure walking past a bench labelled WAITING FOR MOTIVATION · ACTION: the figure keeps walking · CAMERA: eye-level medium shot · MOOD: empowering
 
-**Beat 159** · Script: "You've already told your brain exactly where your feet go next."  
+**Beat 158** · Script: "You've already told your brain exactly where your feet go next."  
 HEADLINE: FEET KNOW · SCENE: a slate-blue figure stepping confidently onto stepping stones in tall grass · ACTION: the feet land on the stones · CAMERA: eye-level medium shot · MOOD: confident
 
-**Beat 160** · Script: "Remember the phone and the couch? An if-then plan uses that same trick."  
+**Beat 159** · Script: "Remember the phone and the couch? An if-then plan uses that same trick."  
 HEADLINE: SAME TRICK · SCENE: a phone with signal lines and a card with signal lines, side by side · ACTION: a slate-blue figure looks between them · CAMERA: eye-level medium shot · MOOD: insightful
 
-**Beat 161** · Script: "But this time, the signal leads somewhere new."  
+**Beat 160** · Script: "But this time, the signal leads somewhere new."  
 HEADLINE: NEW SIGNAL · SCENE: a pair of running shoes by a door with signal lines and an arrow leading outside · ACTION: a slate-blue figure follows the arrow · CAMERA: eye-level medium shot · MOOD: hopeful
 
-**Beat 162** · Script: "If you only take one thing from this video, take this."  
-HEADLINE: TAKE THIS · SCENE: a slate-blue stick figure holding a single glowing lightbulb toward the viewer · ACTION: the figure holds it out warmly · CAMERA: eye-level close-up (head and shoulders) · MOOD: important, warm
+**Beat 161** · Script: "If you only take one thing from this video, take this."  
+HEADLINE: TAKE THIS · SCENE: a slate-blue stick figure holding a single lightbulb with small ink rays toward the viewer · ACTION: the figure holds it out warmly · CAMERA: eye-level close-up (head and shoulders) · MOOD: important, warm
 
-**Beat 163** · Script: "Don't just decide what you want. Decide when, and where."  
+**Beat 162** · Script: "Don't just decide what you want. Decide when, and where."  
 HEADLINE: WHEN, WHERE · SCENE: a card with two big labels WHEN and WHERE, a small clock and a small map pin · ACTION: a slate-blue figure taps the card · CAMERA: eye-level close-up (head and shoulders) · MOOD: clear, strong
 
 
 ### Chapter 8: Walking a new path
 
-**Beat 164** · Script: "So how do you actually make next year different? A few simple ideas."  
+**Beat 163** · Script: "So how do you actually make next year different? A few simple ideas."  
 HEADLINE: SIMPLE IDEAS · SCENE: four small numbered cards 1, 2, 3, 4 on a table · ACTION: a slate-blue figure looks at them · CAMERA: slightly elevated 3/4 view of desk/table · MOOD: inviting
 
-**Beat 165** · Script: "First, pick one thing. Not ten. One."  
+**Beat 164** · Script: "First, pick one thing. Not ten. One."  
 HEADLINE: PICK ONE · SCENE: a large hand-drawn black numeral 1 beside a slate-blue figure crossing out a long list and circling one line · ACTION: the figure circles one item · CAMERA: eye-level medium shot · MOOD: clear
 
-**Beat 166** · Script: "One new path is enough to change a whole year."  
+**Beat 165** · Script: "One new path is enough to change a whole year."  
 HEADLINE: ONE PATH · SCENE: an olive field with one fresh new path starting · ACTION: a slate-blue figure takes the first step on it · CAMERA: eye-level wide shot · MOOD: hopeful
 
-**Beat 167** · Script: "Second, make it tiny. So small it feels almost silly."  
+**Beat 166** · Script: "Second, make it tiny. So small it feels almost silly."  
 HEADLINE: MAKE IT TINY · SCENE: a large hand-drawn black numeral 2 beside a slate-blue figure holding a tiny pebble · ACTION: the figure smiles at how small it is · CAMERA: eye-level medium shot · MOOD: light
 
-**Beat 168** · Script: "Not "work out every day." Just "put on"  
+**Beat 167** · Script: "Not "work out every day." Just "put on"  
 HEADLINE: NOT EVERY DAY · SCENE: two-panel comparison with labels TOO BIG and TINY: a giant dumbbell with a brick-red X, a pair of shoes with a check mark · ACTION: a slate-blue figure picks the shoes · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: clear
 
-**Beat 169** · Script: "my shoes." Tiny steps are easier to repeat,"  
+**Beat 168** · Script: "my shoes." Tiny steps are easier to repeat,"  
 HEADLINE: JUST SHOES · SCENE: a slate-blue figure putting on its shoes · ACTION: the figure smiles · CAMERA: eye-level close-up (head and shoulders) · MOOD: light, easy
 
-**Beat 170** · Script: "and repeating is what wears the path."  
+**Beat 169** · Script: "and repeating is what wears the path."  
 HEADLINE: WEARS THE PATH · SCENE: small footprints slowly flattening a new line through olive grass · ACTION: a slate-blue figure walks the line · CAMERA: eye-level wide shot · MOOD: steady
 
-**Beat 171** · Script: "Third, change one signal in your world. Put the book on your pillow."  
+**Beat 170** · Script: "Third, change one signal in your world. Put the book on your pillow."  
 HEADLINE: CHANGE A SIGNAL · SCENE: a large hand-drawn black numeral 3 beside a book lying on a pillow · ACTION: a slate-blue figure places the book · CAMERA: eye-level medium shot · MOOD: practical
 
-**Beat 172** · Script: "Charge your phone in the kitchen. Leave your shoes by the door."  
+**Beat 171** · Script: "Charge your phone in the kitchen. Leave your shoes by the door."  
 HEADLINE: PHONE, SHOES · SCENE: two-panel comparison with labels KITCHEN and DOOR: a phone charging on a kitchen counter, shoes by the front door · ACTION: a slate-blue figure nods at both · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: practical
 
-**Beat 173** · Script: "Make the new path easy to see,"  
-HEADLINE: EASY TO SEE · SCENE: a pair of running shoes right by a door with a small glow · ACTION: a slate-blue figure smiles at them · CAMERA: eye-level medium shot · MOOD: clear
+**Beat 172** · Script: "Make the new path easy to see,"  
+HEADLINE: EASY TO SEE · SCENE: a pair of running shoes right by a door with small ink sparkle lines · ACTION: a slate-blue figure smiles at them · CAMERA: eye-level medium shot · MOOD: clear
 
-**Beat 174** · Script: "and the old one a little harder to reach."  
+**Beat 173** · Script: "and the old one a little harder to reach."  
 HEADLINE: HARDER TO REACH · SCENE: a phone placed high on a shelf in another room · ACTION: a slate-blue figure looks up at it, shrugging · CAMERA: eye-level medium shot · MOOD: playful
 
-**Beat 175** · Script: "And fourth, when you miss a day, don't throw it all away."  
+**Beat 174** · Script: "And fourth, when you miss a day, don't throw it all away."  
 HEADLINE: MISS A DAY · SCENE: a large hand-drawn black numeral 4 beside a calendar with one day crossed out · ACTION: a slate-blue figure looks calm · CAMERA: eye-level medium shot · MOOD: reassuring
 
-**Beat 176** · Script: "In one study about building habits,"  
+**Beat 175** · Script: "In one study about building habits,"  
 HEADLINE: HABIT STUDY · SCENE: a mustard researcher in a lab coat with a chart labelled DAYS · ACTION: the researcher points at the chart · CAMERA: eye-level medium shot · MOOD: scientific
 
-**Beat 177** · Script: "the middle point was about two months before"  
+**Beat 176** · Script: "the middle point was about two months before"  
 HEADLINE: ABOUT TWO MONTHS · SCENE: a simple curve rising slowly and flattening, a small label 66 DAYS at the middle · ACTION: a mustard researcher points at the middle · CAMERA: eye-level close-up (head and shoulders) · MOOD: clear
 
-**Beat 178** · Script: "a new habit started to feel automatic."  
+**Beat 177** · Script: "a new habit started to feel automatic."  
 HEADLINE: FEELS AUTOMATIC · SCENE: a slate-blue figure walking without effort on a clear new path, a small label AUTOMATIC · ACTION: the figure smiles calmly · CAMERA: eye-level medium shot · MOOD: satisfying
 
-**Beat 179** · Script: "But it was very different for different people."  
-HEADLINE: DIFFERENT PEOPLE · SCENE: three slate-blue figures walking new paths of very different lengths · ACTION: each walks at its own pace · CAMERA: eye-level wide shot · MOOD: reassuring
+**Beat 178** · Script: "But it was very different for different people."  
+HEADLINE: DIFFERENT PEOPLE · SCENE: three sage stick figures walking new paths of very different lengths · ACTION: each walks at its own pace · CAMERA: eye-level wide shot · MOOD: reassuring
 
-**Beat 180** · Script: "For some, less than three weeks. For others, more than eight months."  
+**Beat 179** · Script: "For some, less than three weeks. For others, more than eight months."  
 HEADLINE: WEEKS OR MONTHS · SCENE: two-panel comparison with labels 3 WEEKS and 8 MONTHS: a short path and a very long path · ACTION: a figure walks each path calmly · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: honest
 
-**Beat 181** · Script: "But here's the best part. Missing one day didn't ruin it."  
+**Beat 180** · Script: "But here's the best part. Missing one day didn't ruin it."  
 HEADLINE: BEST PART · SCENE: a slate-blue figure with a small gold star · ACTION: the figure smiles · CAMERA: eye-level close-up (head and shoulders) · MOOD: hopeful
 
-**Beat 182** · Script: "People who slipped once and kept going still got there."  
+**Beat 181** · Script: "People who slipped once and kept going still got there."  
 HEADLINE: SLIPPED ONCE · SCENE: a slate-blue figure stumbling once on a new path, then standing back up · ACTION: the figure dusts itself off · CAMERA: eye-level medium shot · MOOD: kind, resilient
 
-**Beat 183** · Script: "So if you miss a Tuesday, that's not failure."  
+**Beat 182** · Script: "So if you miss a Tuesday, that's not failure."  
 HEADLINE: NOT FAILURE · SCENE: a calendar with TUESDAY crossed out and a label FAILURE with a brick-red X · ACTION: a slate-blue figure looks relieved · CAMERA: eye-level medium shot · MOOD: reassuring
 
-**Beat 184** · Script: "That's just one step in the grass."  
-HEADLINE: ONE STEP · SCENE: a single footprint in the grass beside a new path · ACTION: a slate-blue figure looks at it gently · CAMERA: eye-level close-up (head and shoulders) · MOOD: gentle
+**Beat 183** · Script: "That's just one step in the grass."  
+HEADLINE: ONE STEP · SCENE: a single footprint in the grass beside a new path · ACTION: a slate-blue figure looks at it gently · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: gentle
 
-**Beat 185** · Script: "Get back on the new path on Wednesday."  
+**Beat 184** · Script: "Get back on the new path on Wednesday."  
 HEADLINE: WEDNESDAY · SCENE: a slate-blue figure stepping back onto a new path, a small calendar labelled WEDNESDAY · ACTION: the figure walks on · CAMERA: eye-level medium shot · MOOD: resilient
 
-**Beat 186** · Script: "You don't need a perfect year."  
+**Beat 185** · Script: "You don't need a perfect year."  
 HEADLINE: NOT PERFECT · SCENE: a label PERFECT YEAR with a brick-red X · ACTION: a slate-blue figure looks calm · CAMERA: eye-level medium shot · MOOD: freeing
 
-**Beat 187** · Script: "You need a year with more new steps than old ones."  
+**Beat 186** · Script: "You need a year with more new steps than old ones."  
 HEADLINE: MORE NEW STEPS · SCENE: an olive field with a new path that has many more footprints than an old fading path · ACTION: a slate-blue figure walks the new one · CAMERA: eye-level wide shot · MOOD: hopeful
 
 
 ### Chapter 9: A new year, for real
 
-**Beat 188** · Script: "One honest thing before we finish."  
+**Beat 187** · Script: "One honest thing before we finish."  
 HEADLINE: HONEST THING · SCENE: a slate-blue figure seated beside a mustard friend, both looking ahead · ACTION: the friend speaks softly · CAMERA: eye-level medium shot · MOOD: honest, gentle
 
-**Beat 189** · Script: "Some years repeat because of things you can't control. Money. Health. Loss."  
+**Beat 188** · Script: "Some years repeat because of things you can't control. Money. Health. Loss."  
 HEADLINE: OUT OF CONTROL · SCENE: three-panel row with labels MONEY, HEALTH, LOSS: an empty wallet, a small bandage, a single wilted flower · ACTION: a slate-blue figure looks down in each · CAMERA: multi-panel row with small labels under each panel · MOOD: tender, honest
 
-**Beat 190** · Script: "If this year was hard because life was hard,"  
+**Beat 189** · Script: "If this year was hard because life was hard,"  
 HEADLINE: A HARD YEAR · SCENE: a slate-blue figure walking through rain with a small umbrella · ACTION: the figure keeps going · CAMERA: eye-level medium shot · MOOD: tender
 
-**Beat 191** · Script: "please don't blame yourself for that."  
+**Beat 190** · Script: "please don't blame yourself for that."  
 HEADLINE: NOT YOUR FAULT · SCENE: a slate-blue figure with a brick-red X over a label MY FAULT · ACTION: a mustard friend puts a hand on its shoulder · CAMERA: eye-level medium shot · MOOD: kind
 
-**Beat 192** · Script: "You did what you could with what you had."  
-HEADLINE: YOU DID ENOUGH · SCENE: a slate-blue figure sitting down, a small glowing heart on its chest · ACTION: the figure rests · CAMERA: eye-level close-up (head and shoulders) · MOOD: gentle, warm
+**Beat 191** · Script: "You did what you could with what you had."  
+HEADLINE: YOU DID ENOUGH · SCENE: a slate-blue figure sitting down, a small heart on its chest with small ink sparkle lines · ACTION: the figure rests · CAMERA: eye-level close-up (head and shoulders) · MOOD: gentle, warm
 
-**Beat 193** · Script: "And if you've felt stuck and heavy for a long time,"  
+**Beat 192** · Script: "And if you've felt stuck and heavy for a long time,"  
 HEADLINE: STUCK, HEAVY · SCENE: a slate-blue figure seated with a heavy grey cloud above its head · ACTION: the figure hugs its knees · CAMERA: eye-level close-up (head and shoulders) · MOOD: tender, serious
 
-**Beat 194** · Script: "if it's more than a rut, please talk to someone."  
+**Beat 193** · Script: "if it's more than a rut, please talk to someone."  
 HEADLINE: TALK TO SOMEONE · SCENE: a slate-blue figure seated across from a calm mustard figure, a small warm lamp between them · ACTION: the mustard figure listens · CAMERA: eye-level medium shot · MOOD: caring, safe
 
-**Beat 195** · Script: "A doctor, a counselor, or a helpline."  
+**Beat 194** · Script: "A doctor, a counselor, or a helpline."  
 HEADLINE: ASK FOR HELP · SCENE: three-panel row with labels DOCTOR, COUNSELOR, HELPLINE: a figure with a stethoscope, a figure in a chair, a phone · ACTION: each offers an open hand · CAMERA: multi-panel row with small labels under each panel · MOOD: supportive
 
-**Beat 196** · Script: "Getting help isn't starting over from zero. It's often the first new step."  
+**Beat 195** · Script: "Getting help isn't starting over from zero. It's often the first new step."  
 HEADLINE: FIRST NEW STEP · SCENE: a slate-blue figure taking one step onto a new path, a mustard figure walking beside it · ACTION: they walk together · CAMERA: eye-level medium shot · MOOD: hopeful, supportive
 
-**Beat 197** · Script: "So why do years repeat?"  
+**Beat 196** · Script: "So why do years repeat?"  
 HEADLINE: SO WHY? · SCENE: a slate-blue figure beside a big question mark · ACTION: the figure looks at it calmly · CAMERA: eye-level medium shot · MOOD: reflective
 
-**Beat 198** · Script: "Because a big part of our day runs on autopilot."  
+**Beat 197** · Script: "Because a big part of our day runs on autopilot."  
 HEADLINE: AUTOPILOT · SCENE: a slate-blue figure walking with eyes half closed on a dotted line, a small numeral 1 · ACTION: the figure follows the line · CAMERA: eye-level medium shot · MOOD: recap
 
-**Beat 199** · Script: "Because we change our goals, but not how we see ourselves."  
+**Beat 198** · Script: "Because we change our goals, but not how we see ourselves."  
 HEADLINE: GOAL, NOT SELF · SCENE: a slate-blue figure holding a goals list while looking in a mirror showing an unchanged self, a small numeral 2 · ACTION: the figure frowns at the mirror · CAMERA: eye-level medium shot · MOOD: recap
 
-**Beat 200** · Script: "And because our brain holds on to what's familiar."  
+**Beat 199** · Script: "And because our brain holds on to what's familiar."  
 HEADLINE: FAMILIAR · SCENE: a pink-terracotta brain doodle hugging a teddy bear labelled FAMILIAR, a small numeral 3 · ACTION: the brain clings on · CAMERA: eye-level medium shot · MOOD: recap
 
-**Beat 201** · Script: "But the grass can change."  
+**Beat 200** · Script: "But the grass can change."  
 HEADLINE: GRASS CAN CHANGE · SCENE: an olive field where a new path is just beginning to show · ACTION: small sparkles where the grass bends · CAMERA: eye-level wide shot · MOOD: hopeful
 
-**Beat 202** · Script: "Every path in that field started with one person walking a new way."  
+**Beat 201** · Script: "Every path in that field started with one person walking a new way."  
 HEADLINE: ONE PERSON · SCENE: a single slate-blue figure walking a brand-new line across an untouched field, footprints behind it · ACTION: the figure walks confidently · CAMERA: eye-level wide shot · MOOD: brave, hopeful
 
-**Beat 203** · Script: "So here's your first rep."  
+**Beat 202** · Script: "So here's your first rep."  
 HEADLINE: FIRST REP · SCENE: a slate-blue figure holding a blank card and a pencil · ACTION: the figure looks ready · CAMERA: eye-level medium shot · MOOD: motivating
 
-**Beat 204** · Script: "Before the new year starts, write one if-then sentence."  
+**Beat 203** · Script: "Before the new year starts, write one if-then sentence."  
 HEADLINE: ONE IF-THEN · SCENE: a slate-blue figure writing on a card labelled IF... THEN... beside a calendar page labelled DEC 31 · ACTION: the figure writes carefully · CAMERA: eye-level close-up (head and shoulders) · MOOD: focused
 
-**Beat 205** · Script: "When this happens, I will do that. Make it tiny."  
+**Beat 204** · Script: "When this happens, I will do that. Make it tiny."  
 HEADLINE: MAKE IT TINY · SCENE: a card labelled IF HOME, THEN SHOES with a small pebble beside it · ACTION: a slate-blue figure smiles · CAMERA: eye-level close-up (head and shoulders) · MOOD: light
 
-**Beat 206** · Script: "Put it somewhere you'll see it every morning."  
-HEADLINE: SEE IT DAILY · SCENE: a card stuck on a bathroom mirror with a small sun of morning light · ACTION: a slate-blue figure reads it while brushing teeth · CAMERA: eye-level medium shot · MOOD: steady
+**Beat 205** · Script: "Put it somewhere you'll see it every morning."  
+HEADLINE: SEE IT DAILY · SCENE: a card stuck on a bathroom mirror with small ink sun rays from a window · ACTION: a slate-blue figure reads it while brushing teeth · CAMERA: eye-level medium shot · MOOD: steady
 
-**Beat 207** · Script: "Tell me in the comments,"  
+**Beat 206** · Script: "Tell me in the comments,"  
 HEADLINE: COMMENTS · SCENE: a slate-blue figure beside a large speech bubble with three small dots · ACTION: the figure points at the bubble · CAMERA: eye-level medium shot · MOOD: inviting
 
-**Beat 208** · Script: "what's one small thing you want to do differently next year?"  
+**Beat 207** · Script: "what's one small thing you want to do differently next year?"  
 HEADLINE: DO DIFFERENTLY · SCENE: a slate-blue figure holding a small card labelled NEXT YEAR with a question mark · ACTION: the figure thinks · CAMERA: eye-level close-up (head and shoulders) · MOOD: curious
 
-**Beat 209** · Script: "Write it like a sentence. When, and where."  
+**Beat 208** · Script: "Write it like a sentence. When, and where."  
 HEADLINE: WHEN, WHERE · SCENE: many small speech bubbles each with a tiny clock and a tiny map pin, linked by thin lines · ACTION: a slate-blue figure looks at them, smiling · CAMERA: eye-level wide shot · MOOD: community
 
-**Beat 210** · Script: "And if this helped you feel a little more ready,"  
+**Beat 209** · Script: "And if this helped you feel a little more ready,"  
 HEADLINE: MORE READY · SCENE: a slate-blue figure standing tall at the edge of a field at sunrise · ACTION: the figure smiles · CAMERA: eye-level medium shot · MOOD: warm, ready
 
-**Beat 211** · Script: "subscribe to Psych Pattern."  
+**Beat 210** · Script: "subscribe to Psych Pattern."  
 HEADLINE: SUBSCRIBE · SCENE: a slate-blue figure pointing up at a large terracotta button labelled SUBSCRIBE · ACTION: the figure smiles · CAMERA: eye-level medium shot · MOOD: friendly
 
-**Beat 212** · Script: "Every video here takes one hidden pattern in your"  
+**Beat 211** · Script: "Every video here takes one hidden pattern in your"  
 HEADLINE: HIDDEN PATTERN · SCENE: a pink-terracotta brain doodle with a small magnifying glass revealing a swirl pattern · ACTION: the brain studies the pattern · CAMERA: eye-level medium shot · MOOD: curious
 
-**Beat 213** · Script: "mind and shows you how to use it."  
+**Beat 212** · Script: "mind and shows you how to use it."  
 HEADLINE: USE IT · SCENE: a pink-terracotta brain doodle holding a small key · ACTION: the brain turns the key · CAMERA: eye-level medium shot · MOOD: empowering
 
-**Beat 214** · Script: "Because you don't need a whole new road next year."  
+**Beat 213** · Script: "Because you don't need a whole new road next year."  
 HEADLINE: NO NEW ROAD · SCENE: a slate-blue figure standing beside a big road sign labelled WHOLE NEW ROAD with a brick-red X · ACTION: the figure smiles and turns toward the grass · CAMERA: eye-level medium shot · MOOD: gentle
 
-**Beat 215** · Script: "Just a few new steps, again and again,"  
+**Beat 214** · Script: "Just a few new steps, again and again,"  
 HEADLINE: FEW NEW STEPS · SCENE: a slate-blue figure walking slowly across an olive field, leaving a soft line of footprints · ACTION: the figure walks with calm steps · CAMERA: eye-level wide shot · MOOD: steady, warm
 
-**Beat 216** · Script: "until the grass remembers where you walk."  
+**Beat 215** · Script: "until the grass remembers where you walk."  
 HEADLINE: GRASS REMEMBERS · SCENE: a wide olive field at sunrise with a clear new path leading toward a small warm house, dusty blue sky above · ACTION: a slate-blue figure walks the new path toward the light · CAMERA: eye-level wide shot · MOOD: hopeful, complete
 
 

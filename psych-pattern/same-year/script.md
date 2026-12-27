@@ -68,9 +68,11 @@ You say, I want to run more. But inside, you still think of yourself as someone 
 
 And when the goal and the person don't match, the person usually wins.
 
-There's a lovely little study about this. Before an election, researchers asked people one of two questions. Some were asked, how important is it to you to vote? Others were asked, how important is it to you to be a voter?
+In one study, before an election, researchers asked people one of two questions. Some were asked, how important is it to you to vote? Others were asked, how important is it to you to be a voter?
 
 But the people who were asked about being a voter were more likely to actually show up and vote.
+
+It's only one study, and a later, bigger one didn't find the same thing. But the idea behind it is still worth keeping.
 
 Why? Because "voting" is something you do once. A "voter" is someone you are.
 
@@ -86,7 +88,7 @@ But even when we know this, something pulls us back. And it lives in the part of
 
 Reason number three. Your brain likes what it knows, even when what it knows isn't good for you.
 
-Psychologists have found that people tend to stick with whatever they already have, even when something better is right there. They call it status quo bias. That's just a fancy way of saying: we like things to stay the same.
+Psychologists have found that people tend to stick with whatever they already have, even when something better is right there. They call it status quo bias. We like things to stay the same.
 
 Because to an old part of your brain, familiar means safe. New means unknown. And unknown might be dangerous.
 
@@ -98,7 +100,7 @@ So the moment it gets uncomfortable, your feet slide back to the old way. And yo
 
 But that awkward feeling isn't proof you can't change. It's proof you're finally off the old path.
 
-Here's what I want you to remember. Uncomfortable doesn't mean wrong. Sometimes it just means new.
+Uncomfortable doesn't mean wrong. Sometimes it just means new.
 
 And there's one moment every year when your brain is more ready for new than usual.
 
