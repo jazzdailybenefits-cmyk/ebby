@@ -14,11 +14,11 @@ If that stings a little, I want you to hear this first. You're not lazy. You're 
 
 In one long study, researchers followed people who made New Year's promises. After one week, about three out of four were still going. Two years later? Fewer than one in five.
 
-And here's the twist. Researchers have found that close to half of what we do every single day happens on autopilot. Often while we're thinking about something else.
+And here's the twist. In one study, researchers found that about four out of every ten things people did each day were habits. Done almost on autopilot. Often while they were thinking about something else.
 
-So if your year keeps repeating, maybe it's not because you didn't try. Maybe it's because most of your year was never really chosen.
+So if your year keeps repeating, maybe it's not because you didn't try. Maybe it's because a big part of your year was never really chosen.
 
-In the next few minutes, I want to show you why years repeat, what's really keeping you stuck, and how to make next year feel truly new. And there's one simple sentence, you can write it in ten seconds, that in one study more than doubled the number of people who actually followed through.
+In the next few minutes, I want to show you why years repeat, what's really keeping you stuck, and how to make next year feel truly new. And there's one simple sentence, you can write it in ten seconds, that in one exercise study more than doubled the number of people who actually followed through.
 
 Welcome to Psych Pattern. Let's start with a walk across a field.
 
@@ -46,9 +46,9 @@ So let's look at why those paths are so hard to leave. And the first reason is t
 
 ## Chapter 3: Reason 1: Most of your day runs on autopilot
 
-Reason number one. Most of your day isn't really decided. It just happens.
+Reason number one. A big part of your day isn't really decided. It just happens.
 
-Psychologists who study habits asked people to write down what they were doing and thinking at different times of the day. And they found that close to half of what people did, they did almost the same way, in the same place, nearly every day. Often while their mind was somewhere else.
+Psychologists who study habits asked people to write down what they were doing and thinking at different times of the day. And they found that about four out of every ten things people did were habits. Done almost the same way, in the same place, nearly every day. Often while their mind was somewhere else.
 
 Think about your morning. You probably reach for your phone before you even open your eyes all the way. You didn't decide that today. Your hand just knew.
 
@@ -136,6 +136,8 @@ Here's what they found. In the first two groups, only about one in three people 
 
 Psychologists call this an if-then plan. When this happens, I'll do that. When I get home from work, I'll put on my shoes and walk around the block. After I pour my morning coffee, I'll read one page.
 
+Now, this was one study, about exercise. An if-then plan isn't magic, and it can't promise you'll reach every goal. But many other studies have found that these plans help people follow through on all kinds of things.
+
 Why does it work? Because it builds the new path ahead of time. You're not waiting for motivation. You've already told your brain exactly where your feet go next.
 
 Remember the signals from the start? The phone, the couch? An if-then plan uses that same trick. But this time, the signal leads somewhere new.
@@ -154,7 +156,7 @@ Third, change one signal in your world. Put the book on your pillow. Charge your
 
 And fourth, when you miss a day, don't throw it all away.
 
-In one study about building habits, researchers found it took most people around two months for a new habit to feel automatic. For some, it took much longer. But here's the best part. Missing one day didn't ruin it. People who slipped once and kept going still got there.
+In one study about building habits, the middle point was about two months before a new habit started to feel automatic. But it was very different for different people. For some, less than three weeks. For others, more than eight months. But here's the best part. Missing one day didn't ruin it. People who slipped once and kept going still got there.
 
 So if you miss a Tuesday, that's not failure. That's just one step in the grass. Get back on the new path on Wednesday.
 
