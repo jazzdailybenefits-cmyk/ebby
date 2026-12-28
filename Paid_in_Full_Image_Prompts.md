@@ -197,13 +197,13 @@ A woman's finger stopped on a blurred line in an old ledger, desk lamp glow, clo
 **Image 09A**
 
 ```text
-Tomas, a 63-year-old man with a thin lined face, short white hair, brown work coat, bareheaded, holding his flat grey cap, in one hand and a broom in the other, beside an old iron school gate as Samuel, a 46-year-old man with a weathered face, short greying beard, dark brown eyes, faded navy work shirt with rolled sleeves, walks past, misty morning, wide side view, photorealistic cinematic film still, muted gold and dark blue colours, soft deep shadows, shallow depth of field, 16:9, no text, no watermark
+Tomas, a 63-year-old man with a thin lined face, short white hair, brown work coat, bareheaded, holding his flat grey cap in one hand and a broom in the other, beside an old iron school gate as Samuel, a 46-year-old man with a weathered face, short greying beard, dark brown eyes, faded navy work shirt with rolled sleeves, walks past, misty morning, wide side view, photorealistic cinematic film still, muted gold and dark blue colours, soft deep shadows, shallow depth of field, 16:9, no text, no watermark
 ```
 
 **Image 09B**
 
 ```text
-Tomas, a 63-year-old man with a thin lined face, short white hair, brown work coat, bareheaded, holding his flat grey cap, against his chest, watching someone walk away, misty morning, close-up, photorealistic cinematic film still, muted gold and dark blue colours, soft deep shadows, shallow depth of field, 16:9, no text, no watermark
+Tomas, a 63-year-old man with a thin lined face, short white hair, brown work coat, bareheaded, holding his flat grey cap against his chest, watching someone walk away, misty morning, close-up, photorealistic cinematic film still, muted gold and dark blue colours, soft deep shadows, shallow depth of field, 16:9, no text, no watermark
 ```
 
 ### Scene 10
@@ -533,7 +533,7 @@ A hand in deep shadow holding a pen, finishing a hooked stroke of wet ink on cre
 **Image 30A**
 
 ```text
-Tomas, a 63-year-old man with a thin lined face, short white hair, brown work coat, bareheaded, holding his flat grey cap, against his chest, standing up from a teacher's desk, Samuel, a 46-year-old man with a weathered face, short greying beard, dark brown eyes, faded navy work shirt with rolled sleeves, in the open doorway, lamplit dark classroom, wide shot, photorealistic cinematic film still, muted gold and dark blue colours, soft deep shadows, shallow depth of field, 16:9, no text, no watermark
+Tomas, a 63-year-old man with a thin lined face, short white hair, brown work coat, bareheaded, holding his flat grey cap against his chest, standing up from a teacher's desk, Samuel, a 46-year-old man with a weathered face, short greying beard, dark brown eyes, faded navy work shirt with rolled sleeves, in the open doorway, lamplit dark classroom, wide shot, photorealistic cinematic film still, muted gold and dark blue colours, soft deep shadows, shallow depth of field, 16:9, no text, no watermark
 ```
 
 **Image 30B**
