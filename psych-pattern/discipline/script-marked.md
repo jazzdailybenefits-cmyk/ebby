@@ -14,7 +14,7 @@ You've probably heard of the marshmallow test. A child sits alone in a room with
 
 Now, you'd think the kids who waited the longest were the ones with iron willpower. Staring that marshmallow down. Gripping the chair.
 
-But that's not what the researchers saw. Many of the kids who waited longest did something much simpler. They looked away. They covered their eyes. They sang little songs to themselves. Some turned their chair around completely. [CHECK 1]
+But that's not what the researchers saw. Many of the kids who waited longest did something much simpler. They looked away. They covered their eyes. They found something else to think about. Some turned their whole body away from it. [CHECK 1]
 
 They didn't win by fighting harder. They won by not fighting at all.
 
@@ -42,13 +42,13 @@ And the research on this surprised a lot of psychologists.
 
 ## Chapter 3: Reason 1: Disciplined people fight less
 
-So here's the first big idea. People with strong self-control don't resist temptation more. They face it less.
+So here's the first big idea. People with strong self-control don't win by resisting more. They win by needing to resist less.
 
 In one study, researchers gave people phones that beeped at random times during the day. Every time it beeped, people wrote down whether they were feeling a desire right now. A snack. Their phone. Skipping work. And whether they were trying to resist it. [CHECK 2]
 
 You'd expect the people with the best self-control to be resisting all day long.
 
-They weren't. They actually reported fewer temptations in the first place. And they were using their willpower less often, not more.
+They weren't. If anything, they seemed to need their willpower less. Their habits, choices and surroundings made self-control easier in the first place.
 
 Another study followed students as they worked on their goals over a semester. And the thing that predicted who failed wasn't how hard they fought. It was how often they were tempted. Even among the people who tried hard to resist. [CHECK 3]
 
@@ -116,21 +116,21 @@ And there's one more trick. It's a little sneaky, and it uses the things you alr
 
 This is the trick I promised you at the start.
 
-A researcher named Katy Milkman had a problem a lot of us have. She wanted to go to the gym. But at night, all she wanted to do was relax with a gripping novel. [CHECK 7]
+When she was a student, a researcher named Katy Milkman had a problem a lot of us have. She wanted to go to the gym. But at night, all she wanted to do was relax with a gripping novel. [CHECK 7]
 
 So she had an idea. What if she only let herself enjoy the guilty pleasure while doing the hard thing?
 
-She turned that idea into a study. Some people got gripping audiobooks on a device, but they could only listen to them at the gym. Page-turners. The kind of story you can't wait to get back to. [CHECK 6]
+Years later, she tested the idea properly in a study. Some people got gripping audiobooks on a device, but they could only listen to them at the gym. Page-turners. The kind of story you can't wait to get back to. [CHECK 6]
 
-And those people went to the gym more often. Because now, the gym wasn't just the gym. It was the only place they could find out what happened next in the story.
+And those people went to the gym more often. At first, about fifty percent more often than people without the trick. Because now, the gym wasn't just the gym. It was the only place they could find out what happened next in the story.
 
 She called it temptation bundling. You tie something you want to do to something you need to do.
 
-To be fair, the effect got weaker over time, especially after a holiday break. It's not magic. But it shows something powerful. You don't have to fight your cravings. You can use them.
+To be fair, the effect got weaker over time, especially after the Thanksgiving break, when the gym closed for a while. It's not magic. But it shows something powerful. You don't have to fight your cravings. You can use them.
 
 Only watch your favourite show while you fold laundry. Only listen to that podcast on your walk. Only get the fancy coffee when you sit down to study.
 
-If you only take one thing from this video, take this. Stop trying to beat temptation. Make it work for you instead.
+If you only take one thing from this video, take this. Stop treating discipline like a fight you have to win every day. Build a day with fewer fights, and let the things you love pull you forward.
 
 ## Chapter 8: Small, every day
 
@@ -178,12 +178,12 @@ Each **[CHECK n]** in the script above matches a line here. Everything else in t
 
 | # | Claim in the script | Source to check | Notes |
 |---|---|---|---|
-| 1 | In the marshmallow test, many kids who waited longest looked away, covered their eyes, sang, or turned around. | Mischel & Ebbesen (1970); Mischel, Ebbesen & Zeiss (1972), *Journal of Personality and Social Psychology* | Well documented: distraction and not looking at the treat helped children wait. The script deliberately does **not** claim the test predicts later success in life, which later studies (Watts, Duncan & Quan, 2018) found to be much weaker than first reported. |
-| 2 | In a beeper study, people with high self-control reported fewer temptations and used willpower less often. | Hofmann, Baumeister, Förster & Vohs (2012), *Journal of Personality and Social Psychology*, "Everyday temptations" | Check the exact wording: high trait self-control was linked to fewer and weaker temptations and less frequent resisting. |
+| 1 | In the marshmallow test, many kids who waited longest looked away, covered their eyes, thought about something else, or turned away. | Mischel & Ebbesen (1970); Mischel, Ebbesen & Zeiss (1972), *Journal of Personality and Social Psychology* | Well documented: distraction and not looking at the treat helped children wait. The script deliberately does **not** claim the test predicts later success in life, which later studies (Watts, Duncan & Quan, 2018) found to be much weaker than first reported. |
+| 2 | In a beeper study, people with better self-control weren't fighting temptation all day; they seemed to need willpower less, because habits, choices and surroundings made it easier. | Hofmann, Baumeister, Förster & Vohs (2012), *Journal of Personality and Social Psychology*, "Everyday temptations" (205 adults, 7,827 beeper reports over a week) | Softened after review: the script no longer says the study *proved* high self-control people face fewer temptations. |
 | 3 | In a semester-long student study, how often people were tempted predicted falling short on goals, even among those who tried hard to resist. | Milyavskaya & Inzlicht (2017), *Social Psychological and Personality Science* | Key finding: experiencing temptations (not effortful resisting) predicted lower goal attainment. |
 | 4 | Researchers from over twenty labs repeated a willpower ("ego depletion") experiment and the effect barely showed up. | Hagger et al. (2016), *Perspectives on Psychological Science* (23 labs, about 2,100 participants) | Effect near zero. A second large replication (Vohs et al., 2021) also found a very small effect. The script says scientists still argue, which is accurate. |
 | 5 | People with "want-to" goals reported fewer temptations and made more progress than people with "have-to" goals. | Milyavskaya, Inzlicht, Hope & Koestner (2015), *Journal of Personality and Social Psychology* | "Want-to" = autonomous goals; "have-to" = controlled goals. |
-| 6 | People who could only listen to gripping audiobooks at the gym went more often; the effect faded over time, especially after a holiday break. | Milkman, Minson & Volpp (2014), *Management Science*, "Holding the Hunger Games hostage at the gym" | The boost was largest early on and dropped after the Thanksgiving break. The script does not give a percentage. |
-| 7 | Katy Milkman wanted to exercise but only wanted to relax with a novel at night, which gave her the idea. | Milkman's own accounts (for example her book *How to Change*, 2021, and interviews) | This is her personal origin story, not a study result. Check the details match how she tells it. |
+| 6 | People who could only listen to gripping audiobooks at the gym went more often, at first about 50% more than the control group; the effect faded, especially after the Thanksgiving break when the gym closed. | Milkman, Minson & Volpp (2014), *Management Science*, "Holding the Hunger Games hostage at the gym" | Full-restriction group: 51% more visits early on; encouraged-only group: 29% more. Script says "about fifty percent" at first. |
+| 7 | As a student, Katy Milkman wanted to exercise but only wanted to relax with a novel at night, which gave her the idea; years later she tested it in a study. | Milkman's own accounts (for example her book *How to Change*, 2021, and interviews) | Her personal story (told in an APA interview and in *How to Change*). The script keeps it separate from the experiment ("Years later, she tested the idea…"). Compare with the book's passage if quoting details. |
 | — | "Friction": small extra steps make actions less likely, removing steps makes them more likely. | General finding from habit research (for example Wood & Neal, 2007; Wendy Wood's *Good Habits, Bad Habits*, 2019) | Presented as a general idea, no numbers. |
 | — | "Never miss twice" | Popular habit advice | Presented as advice, not research. |
