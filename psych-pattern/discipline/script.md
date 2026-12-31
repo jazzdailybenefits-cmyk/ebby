@@ -50,7 +50,7 @@ You'd expect the people with the best self-control to be resisting all day long.
 
 They weren't. If anything, they seemed to need their willpower less. Their habits, choices and surroundings made self-control easier in the first place.
 
-Another study followed students as they worked on their goals over a semester. And the thing that predicted who failed wasn't how hard they fought. It was how often they were tempted. Even among the people who tried hard to resist.
+Another study followed students as they worked on their goals over a semester. And the thing that predicted who failed wasn't how hard they fought. It was how often they were tempted. Trying hard to resist didn't seem to help much.
 
 Two people want to stop scrolling at night. One keeps the phone on the pillow and fights it for an hour. The other leaves it charging in the kitchen. The second person isn't more disciplined. They just made sure the fight never started.
 

@@ -26,7 +26,7 @@ FIXED CAST (never change colors)
 - Sage tunic stick figure (#8C9A5B): study participants and other people (the marshmallow-test children drawn as smaller sage figures, beeper-study adults, students, gym-goers).
 - Faceless flat olive silhouettes: the crowd.
 - Brain doodle: personified brain, muted pink-terracotta outline, tiny stick limbs, dot eyes, expressive brows.
-All stick figures: oversized perfectly round white head, grey crescent on the right, dot eyes, expressive brows, no hair, no clothing details.
+All stick figures: oversized perfectly round white head, grey crescent on the right, dot eyes, expressive brows, no hair, no clothing details except small accessories named in the beat (cape, sweatband, sneakers, pajamas, headphones, lab coat, backpack, toolbelt, stethoscope).
 
 RECURRING PROPS (draw them the same way every time)
 - The river: a flat dusty-blue river (#8FA5B5) with simple hand-drawn wave and current lines, wood-brown (#A8703F) banks and olive-green grass (#8A9A5B). Strong current = many fast parallel lines; calm water = a few gentle curves.
