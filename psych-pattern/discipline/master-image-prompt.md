@@ -124,7 +124,7 @@ HEADLINE: NOT WEAK · SCENE: a slate-blue stick figure with a small label WEAK? 
 **Beat 25** · Script: "Maybe you've been fighting a battle you were never supposed to fight."  
 HEADLINE: WRONG BATTLE · SCENE: a slate-blue stick figure holding a small wooden sword, facing a giant cardboard cutout of a cupcake · ACTION: the figure looks unsure, sword lowered · CAMERA: eye-level medium shot · MOOD: gentle, humorous
 
-**Beat 26** · Script: "So in this video, I'll show you what disciplined people actually do differently,"  
+**Beat 26** · Script: "In this video, I'll show you what disciplined people actually do differently,"  
 HEADLINE: DO DIFFERENTLY · SCENE: a slate-blue stick figure looking through a small window at a mustard figure calmly tending a garden · ACTION: the slate-blue figure watches with curiosity · CAMERA: eye-level medium shot · MOOD: curious
 
 **Beat 27** · Script: "why the usual advice wears you out,"  
@@ -424,7 +424,7 @@ HEADLINE: START DIGGING · SCENE: a slate-blue stick figure picking up a wood-br
 **Beat 120** · Script: "This is where it gets practical."  
 HEADLINE: PRACTICAL · SCENE: a slate-blue stick figure with a simple toolbelt holding a shovel and a pencil · ACTION: the figure gives a small nod · CAMERA: eye-level medium shot · MOOD: energetic
 
-**Beat 121** · Script: "If disciplined people face fewer temptations, then the smartest move is"  
+**Beat 121** · Script: "If disciplined people need to resist less, then the smartest move is"  
 HEADLINE: SMART MOVE · SCENE: a slate-blue stick figure studying a simple map of its day with a pencil · ACTION: the figure taps the map, thinking · CAMERA: slightly elevated 3/4 view of desk/table · MOOD: clever
 
 **Beat 122** · Script: "to design your day so the right choice is the easy one."  
@@ -682,7 +682,7 @@ HEADLINE: RECAP · SCENE: a small notebook labelled RECAP, with a boxing glove c
 **Beat 203** · Script: "They face fewer fights."  
 HEADLINE: FEWER FIGHTS · SCENE: a mustard stick figure walking a quiet path with no doors or signs · ACTION: the figure strolls calmly · CAMERA: eye-level medium shot · MOOD: calm
 
-**Beat 204** · Script: "Willpower isn't a tiny battery you're always running out of."  
+**Beat 204** · Script: "Willpower probably isn't a tiny battery you're always running out of."  
 HEADLINE: NOT A BATTERY · SCENE: a battery icon labelled WILLPOWER with a brick-red X across it · ACTION: the X is drawn · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: clear
 
 **Beat 205** · Script: "Want-to goals feel easier than have-to goals."  

@@ -20,7 +20,7 @@ They didn't win by fighting harder. They won by not fighting at all.
 
 So if you've been failing at discipline, maybe you're not weak. Maybe you've been fighting a battle you were never supposed to fight.
 
-So in this video, I'll show you what disciplined people actually do differently, why the usual advice wears you out, and how to build discipline into your day without forcing yourself. And later, I'll share one strange little trick, using something you already love, that got people to go to the gym more often. No extra willpower needed.
+In this video, I'll show you what disciplined people actually do differently, why the usual advice wears you out, and how to build discipline into your day without forcing yourself. And later, I'll share one strange little trick, using something you already love, that got people to go to the gym more often. No extra willpower needed.
 
 Welcome to Psych Pattern. Let's go down to the river.
 
@@ -98,7 +98,7 @@ And once the current is weaker, it's time to start digging.
 
 This is where it gets practical.
 
-If disciplined people face fewer temptations, then the smartest move is to design your day so the right choice is the easy one. And the wrong choice takes a bit more effort.
+If disciplined people need to resist less, then the smartest move is to design your day so the right choice is the easy one. And the wrong choice takes a bit more effort.
 
 Psychologists sometimes call this friction. Every little step between you and an action makes it a bit less likely to happen. Every step you remove makes it more likely.
 
@@ -160,7 +160,7 @@ And if you find you can't make yourself do anything for a long time, if even sma
 
 So, quick recap.
 
-Disciplined people don't fight harder. They face fewer fights. Willpower isn't a tiny battery you're always running out of. Want-to goals feel easier than have-to goals. And the best way to build discipline is to dig the riverbed: make good choices easy, bad choices harder, bundle the hard stuff with things you love, and keep a small daily minimum.
+Disciplined people don't fight harder. They face fewer fights. Willpower probably isn't a tiny battery you're always running out of. Want-to goals feel easier than have-to goals. And the best way to build discipline is to dig the riverbed: make good choices easy, bad choices harder, bundle the hard stuff with things you love, and keep a small daily minimum.
 
 So here's your first rep. Tonight, pick one habit. Just one. And remove one obstacle in its way. Lay out your clothes. Move your phone. Put the book where you'll see it.
 
