@@ -38,7 +38,7 @@ That's what real discipline looks like. Not swimming harder. Digging better.
 
 The people you think of as super disciplined, the friend who goes to the gym every morning, the coworker who never seems distracted, most of them aren't stronger swimmers than you. They just spend less time in the current.
 
-And the research on this surprised a lot of psychologists.
+And the research on this might surprise you.
 
 ## Chapter 3: Reason 1: Disciplined people fight less
 

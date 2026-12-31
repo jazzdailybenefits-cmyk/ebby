@@ -18,7 +18,7 @@ RULES FOR EVERY IMAGE
 7. Before each image, check it against the checklist at the end. If an image breaks the style, regenerate it.
 
 STYLE LOCK (applies to all 221 images)
-STYLE LOCK — Psych Pattern Parchment Sketch: hand-drawn 2D cartoon explainer illustration, 16:9. Bold ALL-CAPS hand-lettered black marker headline at top center (1–3 words). Minimalist bobblehead stick figures: oversized perfectly round white head, thick near-black ink outline, soft grey shading crescent on the right side of the head, two dot eyes, expressive eyebrows, small curved mouth, thin single-line arms and legs, simple solid-color tunic body. Background people are faceless flat olive or ochre silhouettes. Warm aged cream parchment background (#F3E6CF) with faint paper mottling and slight vignette. Palette only: near-black ink #1E1E1E, terracotta #C4663A, slate blue #5E7486, sage green #8C9A5B, mustard #D9A93A, wood brown #A8703F, brick-red accents #B55A3C. Flat, even, shadowless lighting; only the grey head crescent and simple grey contact shadows. Static camera with no dramatic angles (eye-level, or slightly elevated 3/4 for desks and tables). Medium-thick ink lines with a slight hand wobble; props moderately detailed with light texture strokes; generous negative space; bottom 15% kept clear for subtitles. Calm, warm, gently humorous psychology-notebook mood. No photorealism, no 3D, no anime, no gradients, no glossy shading, no neon or saturated colors, no realistic faces, no busy backgrounds, no lens blur, no watermark, no text other than the headline and small labels.
+STYLE LOCK — Psych Pattern Parchment Sketch: hand-drawn 2D cartoon explainer illustration, 16:9. Bold ALL-CAPS hand-lettered black marker headline at top center (1–3 words). Minimalist bobblehead stick figures: oversized perfectly round white head, thick near-black ink outline, soft grey shading crescent on the right side of the head, two dot eyes, expressive eyebrows, small curved mouth, thin single-line arms and legs, simple solid-color tunic body; small accessories only when the beat names them (cape, sweatband, pajamas, headphones, lab coat). Background people are faceless flat olive or ochre silhouettes. Warm aged cream parchment background (#F3E6CF) with faint paper mottling and slight vignette. Palette only: near-black ink #1E1E1E, terracotta #C4663A, slate blue #5E7486, sage green #8C9A5B, mustard #D9A93A, wood brown #A8703F, brick-red accents #B55A3C, dusty blue #8FA5B5 (river, sky), olive ground #8A9A5B (grass). Flat, even, shadowless lighting; only the grey head crescent and simple grey contact shadows. Static camera with no dramatic angles (eye-level, or slightly elevated 3/4 for desks and tables). Medium-thick ink lines with a slight hand wobble; props moderately detailed with light texture strokes; generous negative space; bottom 15% kept clear for subtitles. Calm, warm, gently humorous psychology-notebook mood. No photorealism, no 3D, no anime, no gradients, no glossy shading, no neon or saturated colors, no realistic faces, no busy backgrounds, no lens blur, no watermark, no text other than the headline and small labels.
 
 FIXED CAST (never change colors)
 - Slate-blue tunic stick figure (#5E7486): "you", the one trying to be disciplined. Slate blue is used only for "you".
@@ -110,7 +110,7 @@ HEADLINE: LOOK AWAY · SCENE: two-panel: left a small sage child looking away fr
 HEADLINE: THINK ELSE · SCENE: a small sage child at a table with a thought bubble showing a kite and a cloud, the marshmallow ignored on the plate · ACTION: the child smiles, lost in thought · CAMERA: eye-level medium shot · MOOD: light, playful
 
 **Beat 21** · Script: "Some turned their whole body away from it."  
-HEADLINE: TURN AROUND · SCENE: a small sage child sitting backwards on a chair, back turned to a marshmallow on the table · ACTION: the child hums calmly, facing the wall · CAMERA: eye-level medium shot · MOOD: funny, calm
+HEADLINE: TURN AROUND · SCENE: a small sage child sitting backwards on a chair, back turned to a marshmallow on the table · ACTION: the child sits calmly, facing the wall · CAMERA: eye-level medium shot · MOOD: funny, calm
 
 **Beat 22** · Script: "They didn't win by fighting harder."  
 HEADLINE: NOT HARDER · SCENE: a small boxing glove labelled FIGHT HARDER with a brick-red X across it · ACTION: the X is drawn across the glove · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: clear
@@ -143,16 +143,16 @@ HEADLINE: MORE GYM · SCENE: a simple gym doorway labelled GYM with small sage s
 HEADLINE: NO EXTRA · SCENE: a flexed arm icon labelled EXTRA WILLPOWER with a brick-red X across it · ACTION: the X is drawn across the icon · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: playful
 
 **Beat 32** · Script: "Welcome to Psych Pattern. Let's go down to the river."  
-HEADLINE: TO THE RIVER · SCENE: a slate-blue stick figure standing at the top of a gentle grassy slope, a sky-blue river with simple wave strokes below · ACTION: the figure points toward the river · CAMERA: eye-level wide shot · MOOD: inviting, warm
+HEADLINE: TO THE RIVER · SCENE: a slate-blue stick figure standing at the top of a gentle grassy slope, a dusty-blue (#8FA5B5) river with simple wave strokes below · ACTION: the figure points toward the river · CAMERA: eye-level wide shot · MOOD: inviting, warm
 
 
 ### Chapter 2: Swimming upstream
 
 **Beat 33** · Script: "Imagine you're standing in a river, and you want to get somewhere upstream."  
-HEADLINE: UPSTREAM · SCENE: a slate-blue stick figure standing knee-deep in a sky-blue river, a small arrow labelled UPSTREAM pointing against the flow · ACTION: the figure looks upstream thoughtfully · CAMERA: eye-level wide shot · MOOD: calm, reflective
+HEADLINE: UPSTREAM · SCENE: a slate-blue stick figure standing knee-deep in a dusty-blue (#8FA5B5) river, a small arrow labelled UPSTREAM pointing against the flow · ACTION: the figure looks upstream thoughtfully · CAMERA: eye-level wide shot · MOOD: calm, reflective
 
 **Beat 34** · Script: "You could swim. Every single day, you jump in and fight the current."  
-HEADLINE: FIGHT THE CURRENT · SCENE: a slate-blue stick figure swimming against strong current lines in a sky-blue river · ACTION: the figure swims with effort, splashes around it · CAMERA: eye-level medium shot · MOOD: struggling
+HEADLINE: FIGHT THE CURRENT · SCENE: a slate-blue stick figure swimming against strong current lines in a dusty-blue (#8FA5B5) river · ACTION: the figure swims with effort, splashes around it · CAMERA: eye-level medium shot · MOOD: struggling
 
 **Beat 35** · Script: "Arms burning. Out of breath."  
 HEADLINE: OUT OF BREATH · SCENE: a slate-blue stick figure in the water with small sweat drops and puff lines from its mouth · ACTION: the figure gasps, eyebrows strained · CAMERA: eye-level close-up (head and shoulders) · MOOD: exhausted
@@ -164,7 +164,7 @@ HEADLINE: SOME PROGRESS · SCENE: a slate-blue figure in a river beside a small 
 HEADLINE: PUSHED BACK · SCENE: a slate-blue stick figure being carried backward by current lines past a marker post labelled START · ACTION: the figure flails in surprise · CAMERA: eye-level medium shot · MOOD: frustrating
 
 **Beat 38** · Script: "That's what most of us think discipline is. Swimming against the current, forever."  
-HEADLINE: FOREVER? · SCENE: a long sky-blue river winding to the horizon, a tiny slate-blue figure swimming upstream at the start · ACTION: the figure keeps swimming · CAMERA: eye-level wide shot · MOOD: daunting
+HEADLINE: FOREVER? · SCENE: a long dusty-blue (#8FA5B5) river winding to the horizon, a tiny slate-blue figure swimming upstream at the start · ACTION: the figure keeps swimming · CAMERA: eye-level wide shot · MOOD: daunting
 
 **Beat 39** · Script: "But there's another way to move water. You don't fight the river."  
 HEADLINE: ANOTHER WAY · SCENE: a slate-blue stick figure standing on a grassy riverbank, holding a shovel, looking at the water · ACTION: the figure tilts its head, thinking · CAMERA: eye-level medium shot · MOOD: curious, turning
@@ -176,13 +176,13 @@ HEADLINE: DIG A CHANNEL · SCENE: a slate-blue stick figure digging a small ditc
 HEADLINE: THIS WAY · SCENE: a small ditch dug in olive ground with a hand-drawn arrow pointing toward a little house · ACTION: the arrow points along the ditch · CAMERA: slightly elevated 3/4 view of desk/table · MOOD: clear, simple
 
 **Beat 42** · Script: "And once it's dug, the water flows there on its own."  
-HEADLINE: ON ITS OWN · SCENE: sky-blue water flowing smoothly along the new ditch toward a little house, a slate-blue figure resting on the shovel · ACTION: the figure watches with a satisfied smile · CAMERA: eye-level wide shot · MOOD: satisfying, calm
+HEADLINE: ON ITS OWN · SCENE: dusty-blue (#8FA5B5) water flowing smoothly along the new ditch toward a little house, a slate-blue figure resting on the shovel · ACTION: the figure watches with a satisfied smile · CAMERA: eye-level wide shot · MOOD: satisfying, calm
 
 **Beat 43** · Script: "That's what real discipline looks like. Not swimming harder. Digging better."  
 HEADLINE: DIG BETTER · SCENE: two-panel: left a tired slate-blue figure swimming against a current labelled HARDER, right a calm slate-blue figure digging labelled BETTER · ACTION: the right figure smiles · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: clear, empowering
 
 **Beat 44** · Script: "The people you think of as super disciplined,"  
-HEADLINE: SUPER DISCIPLINED · SCENE: a mustard stick figure standing tall with a small gold star badge labelled DISCIPLINED · ACTION: the figure stands confidently · CAMERA: eye-level medium shot · MOOD: admiring
+HEADLINE: SUPER DISCIPLINED · SCENE: a mustard stick figure standing tall with a small mustard star badge labelled DISCIPLINED · ACTION: the figure stands confidently · CAMERA: eye-level medium shot · MOOD: admiring
 
 **Beat 45** · Script: "the friend who goes to the gym every morning,"  
 HEADLINE: EVERY MORNING · SCENE: a mustard stick figure walking into a gym doorway with a small sunrise behind · ACTION: the figure walks in cheerfully · CAMERA: eye-level medium shot · MOOD: bright
@@ -196,8 +196,8 @@ HEADLINE: NOT STRONGER · SCENE: two stick figures, mustard and slate blue, stan
 **Beat 48** · Script: "They just spend less time in the current."  
 HEADLINE: LESS CURRENT · SCENE: a mustard stick figure walking along a dry riverbank path while a slate-blue figure swims in the current · ACTION: the mustard figure waves at the swimmer · CAMERA: eye-level wide shot · MOOD: insightful
 
-**Beat 49** · Script: "And the research on this surprised a lot of psychologists."  
-HEADLINE: SURPRISED · SCENE: three mustard stick figures in white lab coats looking at one sheet of paper, surprised faces · ACTION: their eyebrows jump up · CAMERA: eye-level medium shot · MOOD: surprising
+**Beat 49** · Script: "And the research on this might surprise you."  
+HEADLINE: SURPRISE · SCENE: a slate-blue stick figure holding one sheet of paper labelled RESEARCH, a small exclamation mark above its head · ACTION: the figure's eyebrows jump up · CAMERA: eye-level close-up (head and shoulders) · MOOD: surprising
 
 
 ### Chapter 3: Reason 1: Disciplined people fight less
@@ -275,10 +275,10 @@ HEADLINE: LOSING · SCENE: a slate-blue stick figure sitting on the floor beside
 HEADLINE: NOT BROKEN · SCENE: a slate-blue stick figure holding a small heart-shaped tag labelled WILLPOWER with no cracks · ACTION: the figure looks at it, relieved · CAMERA: eye-level close-up (head and shoulders) · MOOD: comforting
 
 **Beat 74** · Script: "You might just be standing in the current too often."  
-HEADLINE: TOO OFTEN · SCENE: a slate-blue stick figure standing waist-deep in a sky-blue river, current lines rushing around it · ACTION: the figure braces against the water · CAMERA: eye-level medium shot · MOOD: insightful
+HEADLINE: TOO OFTEN · SCENE: a slate-blue stick figure standing waist-deep in a dusty-blue (#8FA5B5) river, current lines rushing around it · ACTION: the figure braces against the water · CAMERA: eye-level medium shot · MOOD: insightful
 
 **Beat 75** · Script: "But isn't willpower something that runs out? That idea might be wrong too."  
-HEADLINE: RUNS OUT? · SCENE: a slate-blue stick figure holding a small battery icon with one red bar, a question mark above · ACTION: the figure frowns at the battery · CAMERA: eye-level close-up (head and shoulders) · MOOD: curious, turning
+HEADLINE: RUNS OUT? · SCENE: a slate-blue stick figure holding a small battery icon with one brick-red bar, a question mark above · ACTION: the figure frowns at the battery · CAMERA: eye-level close-up (head and shoulders) · MOOD: curious, turning
 
 
 ### Chapter 4: Reason 2: Willpower isn't a battery
@@ -359,7 +359,7 @@ HEADLINE: STUDIES · SCENE: a small stack of papers labelled STUDY 1, STUDY 2, S
 HEADLINE: WHY THIS GOAL? · SCENE: a mustard researcher in a lab coat holding a clipboard, talking to a sage student · ACTION: the student thinks, a question mark above · CAMERA: eye-level medium shot · MOOD: curious
 
 **Beat 100** · Script: "Some goals were "want-to" goals."  
-HEADLINE: WANT-TO · SCENE: a sage stick figure holding up a sage-colored card labelled WANT-TO · ACTION: the figure shows the card · CAMERA: eye-level close-up (head and shoulders) · MOOD: warm
+HEADLINE: WANT-TO · SCENE: a sage stick figure holding up a light card labelled WANT-TO with a small heart on it · ACTION: the figure shows the card · CAMERA: eye-level close-up (head and shoulders) · MOOD: warm
 
 **Beat 101** · Script: "Things people chose because they actually cared about them."  
 HEADLINE: CHOSEN · SCENE: a sage stick figure holding a sage-colored card labelled WANT-TO with a small heart on it · ACTION: the figure hugs the card happily · CAMERA: eye-level medium shot · MOOD: warm
@@ -389,10 +389,10 @@ HEADLINE: EVERY MORNING · SCENE: a slate-blue stick figure in bed tug-of-war wi
 HEADLINE: SNOOZE · SCENE: a slate-blue hand pressing a large snooze button on a round alarm clock · ACTION: the button is pressed down · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: playful
 
 **Beat 110** · Script: "But if you're learning guitar because you love music,"  
-HEADLINE: LOVE MUSIC · SCENE: a mustard stick figure sitting with a wood-brown guitar, small music notes floating · ACTION: the figure strums happily · CAMERA: eye-level medium shot · MOOD: warm, joyful
+HEADLINE: LOVE MUSIC · SCENE: a slate-blue stick figure sitting with a wood-brown guitar, small music notes floating · ACTION: the figure strums happily · CAMERA: eye-level medium shot · MOOD: warm, joyful
 
 **Beat 111** · Script: "you don't need to force yourself to pick it up. You want to."  
-HEADLINE: YOU WANT TO · SCENE: a mustard stick figure reaching eagerly for a guitar leaning on a wall · ACTION: the figure picks it up with a big smile · CAMERA: eye-level medium shot · MOOD: joyful
+HEADLINE: YOU WANT TO · SCENE: a slate-blue stick figure reaching eagerly for a guitar leaning on a wall · ACTION: the figure picks it up with a big smile · CAMERA: eye-level medium shot · MOOD: joyful
 
 **Beat 112** · Script: "So does that mean you should only do things you love? No."  
 HEADLINE: ONLY LOVE? · SCENE: a slate-blue stick figure holding a small heart sign, a brick-red X above a speech bubble labelled ONLY · ACTION: the figure shakes its head gently · CAMERA: eye-level close-up (head and shoulders) · MOOD: honest
@@ -413,7 +413,7 @@ HEADLINE: CALM AFTER · SCENE: two-panel: left a slate-blue figure lifting a sma
 HEADLINE: CONNECT IT · SCENE: a slate-blue stick figure tying a thin string between a card labelled GOAL and a small heart · ACTION: the figure ties a knot · CAMERA: eye-level medium shot · MOOD: meaningful
 
 **Beat 118** · Script: "the current gets weaker."  
-HEADLINE: WEAKER CURRENT · SCENE: a sky-blue river with only a few gentle wave lines, a slate-blue figure standing easily in it · ACTION: the figure stands relaxed · CAMERA: eye-level medium shot · MOOD: relief
+HEADLINE: WEAKER CURRENT · SCENE: a dusty-blue (#8FA5B5) river with only a few gentle wave lines, a slate-blue figure standing easily in it · ACTION: the figure stands relaxed · CAMERA: eye-level medium shot · MOOD: relief
 
 **Beat 119** · Script: "And once the current is weaker, it's time to start digging."  
 HEADLINE: START DIGGING · SCENE: a slate-blue stick figure picking up a wood-brown shovel by a riverbank · ACTION: the figure rolls up imaginary sleeves · CAMERA: eye-level medium shot · MOOD: ready
@@ -476,7 +476,7 @@ HEADLINE: THE POINT · SCENE: a slate-blue stick figure relaxing on a chair with
 HEADLINE: NOT STRONGER · SCENE: a slate-blue stick figure with thin arms holding a tiny dumbbell, a brick-red X beside a big muscle icon · ACTION: the figure grins · CAMERA: eye-level medium shot · MOOD: humorous
 
 **Beat 138** · Script: "You're just making the river flow downhill, toward the life you want."  
-HEADLINE: FLOW DOWNHILL · SCENE: a sky-blue river flowing down a gentle slope toward a small warm house · ACTION: a slate-blue figure walks beside it · CAMERA: eye-level wide shot · MOOD: hopeful
+HEADLINE: FLOW DOWNHILL · SCENE: a dusty-blue (#8FA5B5) river flowing down a gentle slope toward a small warm house · ACTION: a slate-blue figure walks beside it · CAMERA: eye-level wide shot · MOOD: hopeful
 
 **Beat 139** · Script: "And there's one more trick. It's a little sneaky,"  
 HEADLINE: SNEAKY TRICK · SCENE: a slate-blue stick figure peeking from behind a curtain with a small mischievous smile · ACTION: the figure peeks out · CAMERA: eye-level close-up (head and shoulders) · MOOD: mischievous
@@ -497,7 +497,7 @@ HEADLINE: THE RESEARCHER · SCENE: a mustard stick figure with a small backpack 
 HEADLINE: A PROBLEM · SCENE: a mustard stick figure scratching its head beside a gym sign and a couch · ACTION: the figure looks torn · CAMERA: eye-level medium shot · MOOD: relatable
 
 **Beat 144** · Script: "She wanted to go to the gym."  
-HEADLINE: THE GYM · SCENE: a mustard stick figure looking at a simple gym building with a dumbbell sign · ACTION: the figure looks dutiful · CAMERA: eye-level medium shot · MOOD: honest
+HEADLINE: THE GYM · SCENE: a mustard stick figure looking at a simple gym building with a dumbbell sign · ACTION: the figure looks hopeful · CAMERA: eye-level medium shot · MOOD: hopeful, honest
 
 **Beat 145** · Script: "But at night, all she wanted to do"  
 HEADLINE: AT NIGHT · SCENE: a mustard stick figure on a couch at night, a small moon in the window · ACTION: the figure sinks into the couch · CAMERA: eye-level medium shot · MOOD: cozy
@@ -530,7 +530,7 @@ HEADLINE: PAGE-TURNERS · SCENE: a sage stick figure in headphones with wide exc
 HEADLINE: MORE OFTEN · SCENE: a row of sage stick figures in headphones walking into a gym doorway · ACTION: the figures walk in eagerly · CAMERA: eye-level wide shot · MOOD: uplifting
 
 **Beat 155** · Script: "At first, about fifty percent more often than people without the trick."  
-HEADLINE: ABOUT 50% MORE · SCENE: two-panel: left a short bar labelled NO TRICK, right a taller bar labelled TRICK with ABOUT 50% MORE · ACTION: the taller bar rises · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: impressive
+HEADLINE: ABOUT 50% MORE · SCENE: two-panel: left a short bar labelled NO TRICK, right a bar exactly 1.5 times taller labelled TRICK with ABOUT 50% MORE · ACTION: the taller bar rises · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: impressive
 
 **Beat 156** · Script: "Because now, the gym wasn't just the gym."  
 HEADLINE: MORE THAN GYM · SCENE: a sage stick figure on a treadmill with a thought bubble full of adventure scenes, a dragon and a castle · ACTION: the figure walks, lost in the story · CAMERA: eye-level medium shot · MOOD: delighted
@@ -563,7 +563,7 @@ HEADLINE: USE CRAVINGS · SCENE: a slate-blue stick figure riding on the back of
 HEADLINE: SHOW + LAUNDRY · SCENE: a slate-blue stick figure folding laundry in front of a small TV · ACTION: the figure folds and smiles · CAMERA: eye-level medium shot · MOOD: cozy
 
 **Beat 166** · Script: "Only listen to that podcast on your walk."  
-HEADLINE: PODCAST + WALK · SCENE: a slate-blue stick figure walking outside with headphones, small music notes · ACTION: the figure walks happily · CAMERA: eye-level wide shot · MOOD: light
+HEADLINE: PODCAST + WALK · SCENE: a slate-blue stick figure walking outside with headphones, small sound lines near the ears · ACTION: the figure walks happily · CAMERA: eye-level wide shot · MOOD: light
 
 **Beat 167** · Script: "Only get the fancy coffee when you sit down to study."  
 HEADLINE: COFFEE + STUDY · SCENE: a slate-blue stick figure at a desk with books and a fancy coffee cup with a small swirl · ACTION: the figure sips and studies · CAMERA: slightly elevated 3/4 view of desk/table · MOOD: cozy
@@ -584,7 +584,7 @@ HEADLINE: PULL FORWARD · SCENE: a slate-blue stick figure being gently pulled b
 ### Chapter 8: Small, every day
 
 **Beat 172** · Script: "One more piece turns all of this into a real habit."  
-HEADLINE: ONE MORE PIECE · SCENE: a slate-blue stick figure placing the last puzzle piece in a small puzzle · ACTION: the piece clicks in · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: satisfying
+HEADLINE: ONE MORE PIECE · SCENE: a slate-blue stick figure placing the last puzzle piece in a small puzzle · ACTION: the piece clicks in · CAMERA: eye-level medium shot · MOOD: satisfying
 
 **Beat 173** · Script: "Most people try to build discipline with big, dramatic effort."  
 HEADLINE: BIG EFFORT · SCENE: a slate-blue stick figure lifting a giant boulder labelled EFFORT · ACTION: the figure wobbles under it · CAMERA: eye-level medium shot · MOOD: humorous
@@ -629,16 +629,16 @@ HEADLINE: A PAUSE · SCENE: a slate-blue stick figure sitting on a bench to rest
 HEADLINE: PULLING BACK · SCENE: a slate-blue stick figure being tugged backward by current lines toward a sign labelled OLD WAY · ACTION: the figure leans forward, resisting · CAMERA: eye-level medium shot · MOOD: cautionary
 
 **Beat 187** · Script: "Think of it like the river again."  
-HEADLINE: THE RIVER · SCENE: a sky-blue river beside a small half-dug channel · ACTION: a slate-blue figure looks at it, shovel in hand · CAMERA: eye-level wide shot · MOOD: reflective
+HEADLINE: THE RIVER · SCENE: a dusty-blue (#8FA5B5) river beside a small half-dug channel · ACTION: a slate-blue figure looks at it, shovel in hand · CAMERA: eye-level wide shot · MOOD: reflective
 
 **Beat 188** · Script: "One shovel of dirt doesn't build a channel."  
-HEADLINE: ONE SHOVEL · SCENE: a single shovelful of brown dirt beside a tiny dent in the ground · ACTION: the figure looks at the dent, amused · CAMERA: detail close-up on the object, hand or feet named in the scene · MOOD: honest
+HEADLINE: ONE SHOVEL · SCENE: a slate-blue stick figure holding a single shovelful of brown dirt beside a tiny dent in the ground · ACTION: the figure looks at the dent, amused · CAMERA: eye-level medium shot · MOOD: honest
 
 **Beat 189** · Script: "But one shovel every day, for months?"  
 HEADLINE: EVERY DAY · SCENE: three-panel row of one spot of ground showing a ditch growing deeper, labelled DAY 1, DAY 30, DAY 90 · ACTION: the ditch grows panel by panel · CAMERA: multi-panel row with small labels under each panel · MOOD: building
 
 **Beat 190** · Script: "That changes the whole landscape."  
-HEADLINE: NEW LANDSCAPE · SCENE: a wide olive landscape with a long sky-blue channel flowing to a garden and a small warm house · ACTION: a slate-blue figure rests on a shovel · CAMERA: eye-level wide shot · MOOD: awe, satisfying
+HEADLINE: NEW LANDSCAPE · SCENE: a wide olive landscape with a long dusty-blue (#8FA5B5) channel flowing to a garden and a small warm house · ACTION: a slate-blue figure rests on a shovel · CAMERA: eye-level wide shot · MOOD: awe, satisfying
 
 **Beat 191** · Script: "You don't need to be intense. You need to be boringly, gently consistent."  
 HEADLINE: GENTLY CONSISTENT · SCENE: a slate-blue stick figure walking slowly with a small watering can, watering a row of small plants · ACTION: the figure waters calmly · CAMERA: eye-level medium shot · MOOD: calm, warm
@@ -671,7 +671,7 @@ HEADLINE: EVERYTHING HEAVY · SCENE: a slate-blue stick figure trying to lift a 
 HEADLINE: NOT DISCIPLINE · SCENE: a label DISCIPLINE PROBLEM crossed out with a brick-red X beside a slate-blue figure · ACTION: the figure looks up · CAMERA: eye-level close-up (head and shoulders) · MOOD: caring
 
 **Beat 200** · Script: "Please talk to someone. A doctor, a counselor, or a helpline."  
-HEADLINE: TALK TO SOMEONE · SCENE: three-panel row: a doctor with a stethoscope, a counselor in a chair, a phone, labelled DOCTOR, COUNSELOR, HELPLINE · ACTION: each panel shows a helper · CAMERA: multi-panel row with small labels under each panel · MOOD: caring, safe
+HEADLINE: TALK TO SOMEONE · SCENE: three-panel row: a sage-tunic doctor with a stethoscope, a sage-tunic counselor in a chair, a phone, labelled DOCTOR, COUNSELOR, HELPLINE · ACTION: each panel shows a helper · CAMERA: multi-panel row with small labels under each panel · MOOD: caring, safe
 
 **Beat 201** · Script: "You deserve support, not more pressure."  
 HEADLINE: SUPPORT · SCENE: a mustard stick figure placing a gentle hand on a slate-blue figure's shoulder · ACTION: both figures sit together · CAMERA: eye-level medium shot · MOOD: warm, safe
@@ -689,7 +689,7 @@ HEADLINE: NOT A BATTERY · SCENE: a battery icon labelled WILLPOWER with a brick
 HEADLINE: WANT-TO WINS · SCENE: two-panel: left a light card labelled WANT-TO floating, right a heavy card labelled HAVE-TO on the ground · ACTION: the light card floats up · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: clear
 
 **Beat 206** · Script: "And the best way to build discipline is to dig the riverbed:"  
-HEADLINE: DIG THE RIVERBED · SCENE: a slate-blue stick figure digging a channel next to a sky-blue river · ACTION: the figure digs with a smile · CAMERA: eye-level medium shot · MOOD: empowering
+HEADLINE: DIG THE RIVERBED · SCENE: a slate-blue stick figure digging a channel next to a dusty-blue (#8FA5B5) river · ACTION: the figure digs with a smile · CAMERA: eye-level medium shot · MOOD: empowering
 
 **Beat 207** · Script: "make good choices easy, bad choices harder,"  
 HEADLINE: EASY / HARD · SCENE: two-panel: left a smooth path to a book labelled EASY, right grey blocks before a phone labelled HARDER · ACTION: small arrows point along each · CAMERA: two-panel comparison, thin hand-drawn vertical divider · MOOD: practical
@@ -734,7 +734,7 @@ HEADLINE: USE IT · SCENE: the brain doodle handing a small key to a slate-blue 
 HEADLINE: NOT A FIGHT · SCENE: a slate-blue stick figure standing on the riverbank, a pair of boxing gloves left on the grass · ACTION: the figure looks at the gentle water · CAMERA: eye-level wide shot · MOOD: calm, reflective
 
 **Beat 221** · Script: "It's about digging a path, so the water finds its own way."  
-HEADLINE: ITS OWN WAY · SCENE: a wide olive landscape at sunrise, a sky-blue channel flowing to a small warm house, a slate-blue figure resting on a shovel · ACTION: the water flows on its own · CAMERA: eye-level wide shot · MOOD: hopeful, complete
+HEADLINE: ITS OWN WAY · SCENE: a wide olive landscape at sunrise, a dusty-blue (#8FA5B5) channel flowing to a small warm house, a slate-blue figure resting on a shovel · ACTION: the water flows on its own · CAMERA: eye-level wide shot · MOOD: hopeful, complete
 
 
 ---
